@@ -1,0 +1,11 @@
+pandas
+numpy
+openpyxl
+matplotlib
+seaborn
+plotly
+jupyter
+ipykernel
+streamlit
+sqlalchemy
+pytest

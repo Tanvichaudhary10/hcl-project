@@ -1,0 +1,1001 @@
+Transaction_ID,Date,Transaction_Type,Category,Amount,Payment_Method,Account_Type,Description
+TXN0001,2025-01-01,Expense,Entertainment,816.64,UPI,Savings Account,Movie Ticket Booking
+TXN0002,2025-01-02,Expense,Bills,11500.0,Net Banking,Savings Account,Monthly House Rent
+TXN0003,2025-01-02,Expense,Entertainment,428.59,Debit Card,Savings Account,Weekend Outing with Friends
+TXN0004,2025-01-02,Expense,Food,785.64,UPI,Savings Account,Grocery Store Purchase
+TXN0005,2025-01-02,Expense,Food,745.98,Cash,Cash Wallet,Fresh Vegetables and Fruits
+TXN0006,2025-01-03,Income,Salary,56643.74,Net Banking,Savings Account,Monthly Salary Credit
+TXN0007,2025-01-03,Expense,Bills,1463.77,Net Banking,Savings Account,Cooking Gas Cylinder Refill
+TXN0008,2025-01-03,Expense,Entertainment,569.08,Debit Card,Savings Account,Indoor Games and Bowling
+TXN0009,2025-01-05,Expense,Shopping,2183.59,Cash,Cash Wallet,Clothing and Footwear
+TXN0010,2025-01-05,Expense,Transportation,185.84,Cash,Cash Wallet,City Bus Pass
+TXN0011,2025-01-05,Expense,Transportation,609.68,Cash,Cash Wallet,Train Ticket Booking
+TXN0012,2025-01-05,Expense,Transportation,403.39,UPI,Savings Account,Metro Card Recharge
+TXN0013,2025-01-06,Expense,Entertainment,266.5,UPI,Savings Account,Movie Ticket Booking
+TXN0014,2025-01-07,Expense,Food,655.82,UPI,Savings Account,Grocery Store Purchase
+TXN0015,2025-01-07,Expense,Food,478.49,Cash,Cash Wallet,Bakery and Dairy Items
+TXN0016,2025-01-08,Expense,Bills,1944.71,Debit Card,Savings Account,Cooking Gas Cylinder Refill
+TXN0017,2025-01-09,Income,Freelancing,14803.18,UPI,Savings Account,Freelance Data Analytics Project
+TXN0018,2025-01-10,Expense,Food,100.67,Credit Card,Credit Card,Grocery Store Purchase
+TXN0019,2025-01-11,Expense,Bills,2355.83,Credit Card,Credit Card,Water and Maintenance Charge
+TXN0020,2025-01-11,Expense,Entertainment,1015.45,Credit Card,Credit Card,Music App Subscription
+TXN0021,2025-01-12,Expense,Healthcare,2437.92,UPI,Savings Account,Diagnostic Lab Test
+TXN0022,2025-01-12,Expense,Other,1307.15,Debit Card,Savings Account,Courier and Postage Charge
+TXN0023,2025-01-13,Expense,Entertainment,1484.96,Credit Card,Credit Card,Music App Subscription
+TXN0024,2025-01-13,Expense,Other,1382.89,Net Banking,Savings Account,Miscellaneous Personal Expense
+TXN0025,2025-01-13,Expense,Shopping,3588.63,Credit Card,Credit Card,Home Household Supplies
+TXN0026,2025-01-14,Expense,Food,261.6,UPI,Savings Account,Online Food Order
+TXN0027,2025-01-16,Expense,Transportation,256.07,Cash,Cash Wallet,City Bus Pass
+TXN0028,2025-01-18,Expense,Food,1012.28,UPI,Savings Account,Online Food Order
+TXN0029,2025-01-18,Expense,Food,878.62,UPI,Savings Account,Restaurant Dinner
+TXN0030,2025-01-19,Expense,Entertainment,850.78,Debit Card,Savings Account,Music App Subscription
+TXN0031,2025-01-19,Expense,Food,624.02,Cash,Cash Wallet,Grocery Store Purchase
+TXN0032,2025-01-19,Expense,Food,729.89,Cash,Cash Wallet,Coffee Shop Snack
+TXN0033,2025-01-19,Expense,Shopping,2722.79,Cash,Cash Wallet,Home Household Supplies
+TXN0034,2025-01-19,Expense,Shopping,4140.59,Credit Card,Credit Card,Clothing and Footwear
+TXN0035,2025-01-20,Expense,Food,450.94,Cash,Cash Wallet,Online Food Order
+TXN0036,2025-01-20,Expense,Food,199.22,Cash,Cash Wallet,Restaurant Dinner
+TXN0037,2025-01-20,Expense,Healthcare,685.92,Credit Card,Credit Card,Dental Checkup
+TXN0038,2025-01-21,Expense,Entertainment,1230.76,Credit Card,Credit Card,Indoor Games and Bowling
+TXN0039,2025-01-21,Expense,Food,967.35,Cash,Cash Wallet,Online Food Order
+TXN0040,2025-01-21,Expense,Healthcare,2177.47,UPI,Savings Account,General Physician Consultation
+TXN0041,2025-01-21,Expense,Transportation,678.35,UPI,Savings Account,Train Ticket Booking
+TXN0042,2025-01-23,Expense,Other,424.2,Debit Card,Savings Account,Miscellaneous Personal Expense
+TXN0043,2025-01-24,Expense,Food,616.93,Debit Card,Savings Account,Fresh Vegetables and Fruits
+TXN0044,2025-01-24,Expense,Healthcare,1521.69,Debit Card,Savings Account,Medical Pharmacy Medicines
+TXN0045,2025-01-24,Expense,Shopping,2257.7,Debit Card,Savings Account,Clothing and Footwear
+TXN0046,2025-01-24,Expense,Transportation,130.89,Debit Card,Savings Account,Cab Commute
+TXN0047,2025-01-25,Expense,Other,559.41,UPI,Savings Account,Miscellaneous Personal Expense
+TXN0048,2025-01-26,Expense,Entertainment,369.91,Credit Card,Credit Card,Weekend Outing with Friends
+TXN0049,2025-01-26,Expense,Other,1149.28,UPI,Savings Account,Miscellaneous Personal Expense
+TXN0050,2025-01-27,Expense,Bills,497.14,UPI,Savings Account,Water and Maintenance Charge
+TXN0051,2025-01-27,Expense,Food,771.64,UPI,Savings Account,Online Food Order
+TXN0052,2025-01-27,Expense,Shopping,1430.35,Debit Card,Savings Account,Online Electronics Accessory
+TXN0053,2025-01-28,Income,Freelancing,9766.54,Net Banking,Savings Account,Freelance Consulting Fee
+TXN0054,2025-01-28,Expense,Bills,1386.58,UPI,Savings Account,Water and Maintenance Charge
+TXN0055,2025-01-28,Expense,Food,371.78,Cash,Cash Wallet,Grocery Store Purchase
+TXN0056,2025-01-28,Expense,Transportation,443.29,Cash,Cash Wallet,Auto Rickshaw Ride
+TXN0057,2025-01-29,Expense,Food,366.95,UPI,Savings Account,Grocery Store Purchase
+TXN0058,2025-01-30,Expense,Bills,2217.16,Net Banking,Savings Account,Broadband Internet Bill
+TXN0059,2025-01-30,Expense,Shopping,1048.77,Credit Card,Credit Card,Clothing and Footwear
+TXN0060,2025-01-31,Expense,Education,953.73,UPI,Savings Account,Stationery and Notebooks
+TXN0061,2025-01-31,Expense,Shopping,2528.22,Debit Card,Savings Account,Personal Care Essentials
+TXN0062,2025-01-31,Expense,Transportation,635.01,UPI,Savings Account,City Bus Pass
+TXN0063,2025-02-01,Income,Salary,56184.21,Net Banking,Savings Account,Monthly Salary Credit
+TXN0064,2025-02-01,Expense,Entertainment,913.88,Credit Card,Credit Card,Weekend Outing with Friends
+TXN0065,2025-02-01,Expense,Entertainment,799.51,UPI,Savings Account,Music App Subscription
+TXN0066,2025-02-01,Expense,Food,654.01,Debit Card,Savings Account,Restaurant Dinner
+TXN0067,2025-02-03,Expense,Bills,11500.0,Net Banking,Savings Account,Monthly House Rent
+TXN0068,2025-02-03,Expense,Food,1061.71,UPI,Savings Account,Restaurant Dinner
+TXN0069,2025-02-03,Expense,Healthcare,1785.96,UPI,Savings Account,Medical Pharmacy Medicines
+TXN0070,2025-02-04,Expense,Bills,1669.08,UPI,Savings Account,Electricity Bill Payment
+TXN0071,2025-02-04,Expense,Food,147.99,UPI,Savings Account,Restaurant Dinner
+TXN0072,2025-02-04,Expense,Healthcare,1528.02,UPI,Savings Account,Diagnostic Lab Test
+TXN0073,2025-02-04,Expense,Shopping,3516.94,UPI,Savings Account,Online Electronics Accessory
+TXN0074,2025-02-04,Expense,Transportation,65.44,Cash,Cash Wallet,Auto Rickshaw Ride
+TXN0075,2025-02-05,Expense,Food,185.36,UPI,Savings Account,Bakery and Dairy Items
+TXN0076,2025-02-05,Expense,Food,818.07,UPI,Savings Account,Grocery Store Purchase
+TXN0077,2025-02-05,Expense,Food,1195.25,Cash,Cash Wallet,Bakery and Dairy Items
+TXN0078,2025-02-06,Expense,Food,435.62,UPI,Savings Account,Bakery and Dairy Items
+TXN0079,2025-02-06,Expense,Food,825.38,Debit Card,Savings Account,Fresh Vegetables and Fruits
+TXN0080,2025-02-06,Expense,Healthcare,1242.17,Credit Card,Credit Card,Diagnostic Lab Test
+TXN0081,2025-02-06,Expense,Healthcare,2151.43,UPI,Savings Account,Dental Checkup
+TXN0082,2025-02-06,Expense,Transportation,194.56,Cash,Cash Wallet,Train Ticket Booking
+TXN0083,2025-02-07,Expense,Bills,2206.66,Debit Card,Savings Account,Cooking Gas Cylinder Refill
+TXN0084,2025-02-07,Expense,Shopping,3647.71,UPI,Savings Account,Home Household Supplies
+TXN0085,2025-02-08,Expense,Bills,618.29,Net Banking,Savings Account,Water and Maintenance Charge
+TXN0086,2025-02-08,Expense,Food,243.51,UPI,Savings Account,Restaurant Dinner
+TXN0087,2025-02-08,Expense,Transportation,419.19,Cash,Cash Wallet,Two-Wheeler Fuel Refill
+TXN0088,2025-02-09,Expense,Food,1032.4,UPI,Savings Account,Online Food Order
+TXN0089,2025-02-10,Expense,Food,178.41,Cash,Cash Wallet,Online Food Order
+TXN0090,2025-02-11,Expense,Food,658.15,Cash,Cash Wallet,Fresh Vegetables and Fruits
+TXN0091,2025-02-12,Income,Freelancing,5630.13,Net Banking,Savings Account,Freelance Data Analytics Project
+TXN0092,2025-02-12,Expense,Entertainment,256.96,Debit Card,Savings Account,Weekend Outing with Friends
+TXN0093,2025-02-12,Expense,Food,989.49,UPI,Savings Account,Online Food Order
+TXN0094,2025-02-12,Expense,Shopping,2354.59,Debit Card,Savings Account,Backpack and Accessories
+TXN0095,2025-02-12,Expense,Transportation,156.12,Cash,Cash Wallet,City Bus Pass
+TXN0096,2025-02-12,Expense,Transportation,216.74,Debit Card,Savings Account,Two-Wheeler Fuel Refill
+TXN0097,2025-02-13,Expense,Education,1476.63,Net Banking,Savings Account,Reference Textbook Purchase
+TXN0098,2025-02-13,Expense,Other,901.79,UPI,Savings Account,Miscellaneous Personal Expense
+TXN0099,2025-02-13,Expense,Shopping,2487.51,Credit Card,Credit Card,Backpack and Accessories
+TXN0100,2025-02-13,Expense,Transportation,283.89,UPI,Savings Account,Two-Wheeler Fuel Refill
+TXN0101,2025-02-13,Expense,Transportation,146.32,UPI,Savings Account,Metro Card Recharge
+TXN0102,2025-02-14,Expense,Food,682.12,Cash,Cash Wallet,Grocery Store Purchase
+TXN0103,2025-02-14,Expense,Food,1024.69,UPI,Savings Account,Online Food Order
+TXN0104,2025-02-14,Expense,Shopping,3348.19,UPI,Savings Account,Backpack and Accessories
+TXN0105,2025-02-14,Expense,Shopping,1571.04,Credit Card,Credit Card,Online Electronics Accessory
+TXN0106,2025-02-15,Expense,Food,712.8,Debit Card,Savings Account,Coffee Shop Snack
+TXN0107,2025-02-15,Expense,Transportation,395.33,UPI,Savings Account,Two-Wheeler Fuel Refill
+TXN0108,2025-02-15,Expense,Transportation,312.23,Cash,Cash Wallet,Two-Wheeler Fuel Refill
+TXN0109,2025-02-16,Expense,Food,684.91,Cash,Cash Wallet,Restaurant Dinner
+TXN0110,2025-02-17,Expense,Healthcare,1518.51,Net Banking,Savings Account,Diagnostic Lab Test
+TXN0111,2025-02-17,Expense,Other,1109.36,Credit Card,Credit Card,Charity Donation
+TXN0112,2025-02-17,Expense,Transportation,580.81,UPI,Savings Account,Two-Wheeler Fuel Refill
+TXN0113,2025-02-18,Expense,Other,1292.5,Net Banking,Savings Account,Courier and Postage Charge
+TXN0114,2025-02-19,Expense,Food,910.59,Cash,Cash Wallet,Bakery and Dairy Items
+TXN0115,2025-02-19,Expense,Food,701.09,Cash,Cash Wallet,Grocery Store Purchase
+TXN0116,2025-02-19,Expense,Transportation,522.72,Cash,Cash Wallet,Cab Commute
+TXN0117,2025-02-20,Expense,Education,2916.72,Net Banking,Savings Account,Exam Registration Fee
+TXN0118,2025-02-20,Expense,Entertainment,395.92,Credit Card,Credit Card,Streaming Subscription Renewal
+TXN0119,2025-02-20,Expense,Food,311.9,UPI,Savings Account,Restaurant Dinner
+TXN0120,2025-02-21,Expense,Food,470.93,Cash,Cash Wallet,Grocery Store Purchase
+TXN0121,2025-02-21,Expense,Food,193.46,UPI,Savings Account,Grocery Store Purchase
+TXN0122,2025-02-21,Expense,Other,266.6,Cash,Cash Wallet,ATM Convenience Fee
+TXN0123,2025-02-21,Expense,Other,851.18,UPI,Savings Account,Courier and Postage Charge
+TXN0124,2025-02-21,Expense,Other,475.94,Debit Card,Savings Account,Miscellaneous Personal Expense
+TXN0125,2025-02-21,Expense,Shopping,431.42,Debit Card,Savings Account,Backpack and Accessories
+TXN0126,2025-02-22,Income,Freelancing,16207.47,Net Banking,Savings Account,Dashboard Prototype Freelance Payout
+TXN0127,2025-02-22,Income,Other,2226.74,Net Banking,Savings Account,Bank Cashback Reward
+TXN0128,2025-02-22,Expense,Food,1085.01,UPI,Savings Account,Bakery and Dairy Items
+TXN0129,2025-02-22,Expense,Transportation,643.24,UPI,Savings Account,Auto Rickshaw Ride
+TXN0130,2025-02-22,Expense,Transportation,289.27,UPI,Savings Account,Metro Card Recharge
+TXN0131,2025-02-23,Expense,Education,1418.69,Credit Card,Credit Card,Online Certification Course
+TXN0132,2025-02-23,Expense,Food,316.32,UPI,Savings Account,Restaurant Dinner
+TXN0133,2025-02-24,Expense,Food,1068.04,UPI,Savings Account,Coffee Shop Snack
+TXN0134,2025-02-24,Expense,Food,376.31,UPI,Savings Account,Coffee Shop Snack
+TXN0135,2025-02-24,Expense,Shopping,3411.19,Credit Card,Credit Card,Home Household Supplies
+TXN0136,2025-02-24,Expense,Shopping,2478.66,Cash,Cash Wallet,Home Household Supplies
+TXN0137,2025-02-25,Expense,Entertainment,1362.24,Debit Card,Savings Account,Movie Ticket Booking
+TXN0138,2025-02-25,Expense,Entertainment,485.29,UPI,Savings Account,Streaming Subscription Renewal
+TXN0139,2025-02-25,Expense,Food,611.72,UPI,Savings Account,Bakery and Dairy Items
+TXN0140,2025-02-25,Expense,Transportation,131.54,UPI,Savings Account,Metro Card Recharge
+TXN0141,2025-02-25,Expense,Transportation,420.57,Cash,Cash Wallet,Two-Wheeler Fuel Refill
+TXN0142,2025-02-25,Expense,Transportation,669.91,UPI,Savings Account,Two-Wheeler Fuel Refill
+TXN0143,2025-02-25,Expense,Transportation,390.1,Debit Card,Savings Account,City Bus Pass
+TXN0144,2025-02-26,Expense,Transportation,382.96,UPI,Savings Account,Two-Wheeler Fuel Refill
+TXN0145,2025-02-26,Expense,Transportation,190.95,UPI,Savings Account,Train Ticket Booking
+TXN0146,2025-02-27,Expense,Transportation,303.31,Cash,Cash Wallet,Two-Wheeler Fuel Refill
+TXN0147,2025-02-28,Expense,Food,831.71,UPI,Savings Account,Coffee Shop Snack
+TXN0148,2025-02-28,Expense,Shopping,2663.24,UPI,Savings Account,Online Electronics Accessory
+TXN0149,2025-03-03,Income,Salary,56716.39,Net Banking,Savings Account,Employer Payroll Deposit
+TXN0150,2025-03-04,Expense,Food,445.71,Credit Card,Credit Card,Coffee Shop Snack
+TXN0151,2025-03-05,Expense,Bills,11500.0,Net Banking,Savings Account,Monthly House Rent
+TXN0152,2025-03-05,Expense,Bills,1166.64,Net Banking,Savings Account,Water and Maintenance Charge
+TXN0153,2025-03-05,Expense,Food,1021.14,UPI,Savings Account,Bakery and Dairy Items
+TXN0154,2025-03-05,Expense,Transportation,354.06,UPI,Savings Account,Auto Rickshaw Ride
+TXN0155,2025-03-06,Expense,Food,729.18,Cash,Cash Wallet,Fresh Vegetables and Fruits
+TXN0156,2025-03-06,Expense,Shopping,522.91,UPI,Savings Account,Online Electronics Accessory
+TXN0157,2025-03-07,Expense,Bills,2033.14,UPI,Savings Account,Broadband Internet Bill
+TXN0158,2025-03-07,Expense,Entertainment,1364.04,UPI,Savings Account,Indoor Games and Bowling
+TXN0159,2025-03-07,Expense,Healthcare,841.11,Cash,Cash Wallet,General Physician Consultation
+TXN0160,2025-03-07,Expense,Transportation,435.6,UPI,Savings Account,Auto Rickshaw Ride
+TXN0161,2025-03-08,Income,Freelancing,9904.63,Net Banking,Savings Account,Freelance Data Analytics Project
+TXN0162,2025-03-08,Expense,Food,313.89,Cash,Cash Wallet,Grocery Store Purchase
+TXN0163,2025-03-09,Expense,Shopping,1953.95,UPI,Savings Account,Backpack and Accessories
+TXN0164,2025-03-09,Expense,Transportation,676.77,UPI,Savings Account,City Bus Pass
+TXN0165,2025-03-10,Expense,Food,822.62,UPI,Savings Account,Online Food Order
+TXN0166,2025-03-10,Expense,Food,88.56,UPI,Savings Account,Online Food Order
+TXN0167,2025-03-10,Expense,Healthcare,2207.91,Net Banking,Savings Account,Dental Checkup
+TXN0168,2025-03-12,Expense,Education,298.91,Net Banking,Savings Account,Stationery and Notebooks
+TXN0169,2025-03-12,Expense,Food,204.51,UPI,Savings Account,Restaurant Dinner
+TXN0170,2025-03-13,Income,Freelancing,6037.36,Net Banking,Savings Account,Part-time Technical Writing Payment
+TXN0171,2025-03-13,Expense,Entertainment,801.85,UPI,Savings Account,Movie Ticket Booking
+TXN0172,2025-03-13,Expense,Healthcare,1936.36,Debit Card,Savings Account,General Physician Consultation
+TXN0173,2025-03-13,Expense,Healthcare,1305.33,Cash,Cash Wallet,First Aid and Vitamins
+TXN0174,2025-03-13,Expense,Shopping,2235.34,Debit Card,Savings Account,Personal Care Essentials
+TXN0175,2025-03-14,Expense,Shopping,3768.76,Debit Card,Savings Account,Personal Care Essentials
+TXN0176,2025-03-15,Expense,Shopping,3081.88,Debit Card,Savings Account,Clothing and Footwear
+TXN0177,2025-03-15,Expense,Transportation,518.22,UPI,Savings Account,Auto Rickshaw Ride
+TXN0178,2025-03-15,Expense,Transportation,166.96,Cash,Cash Wallet,Train Ticket Booking
+TXN0179,2025-03-16,Income,Freelancing,8949.58,UPI,Savings Account,Part-time Technical Writing Payment
+TXN0180,2025-03-16,Expense,Bills,1129.84,Net Banking,Savings Account,Mobile Postpaid Recharge
+TXN0181,2025-03-16,Expense,Food,349.35,Cash,Cash Wallet,Bakery and Dairy Items
+TXN0182,2025-03-16,Expense,Other,1227.78,Net Banking,Savings Account,ATM Convenience Fee
+TXN0183,2025-03-17,Expense,Food,198.96,UPI,Savings Account,Campus Canteen Lunch
+TXN0184,2025-03-17,Expense,Food,1078.41,Debit Card,Savings Account,Grocery Store Purchase
+TXN0185,2025-03-17,Expense,Food,316.44,UPI,Savings Account,Bakery and Dairy Items
+TXN0186,2025-03-18,Expense,Bills,2087.15,Debit Card,Savings Account,Electricity Bill Payment
+TXN0187,2025-03-18,Expense,Food,289.74,UPI,Savings Account,Online Food Order
+TXN0188,2025-03-18,Expense,Food,185.82,UPI,Savings Account,Coffee Shop Snack
+TXN0189,2025-03-18,Expense,Food,1118.46,Cash,Cash Wallet,Grocery Store Purchase
+TXN0190,2025-03-18,Expense,Transportation,445.96,UPI,Savings Account,Auto Rickshaw Ride
+TXN0191,2025-03-19,Expense,Food,1102.95,Cash,Cash Wallet,Campus Canteen Lunch
+TXN0192,2025-03-19,Expense,Food,843.92,UPI,Savings Account,Campus Canteen Lunch
+TXN0193,2025-03-20,Expense,Bills,2106.74,UPI,Savings Account,Mobile Postpaid Recharge
+TXN0194,2025-03-20,Expense,Food,140.8,UPI,Savings Account,Fresh Vegetables and Fruits
+TXN0195,2025-03-20,Expense,Food,592.35,Debit Card,Savings Account,Coffee Shop Snack
+TXN0196,2025-03-20,Expense,Other,1323.22,Cash,Cash Wallet,Courier and Postage Charge
+TXN0197,2025-03-21,Expense,Food,896.88,UPI,Savings Account,Bakery and Dairy Items
+TXN0198,2025-03-22,Expense,Food,800.91,Credit Card,Credit Card,Grocery Store Purchase
+TXN0199,2025-03-22,Expense,Shopping,397.37,Cash,Cash Wallet,Home Household Supplies
+TXN0200,2025-03-23,Expense,Food,287.68,UPI,Savings Account,Restaurant Dinner
+TXN0201,2025-03-23,Expense,Healthcare,752.92,Credit Card,Credit Card,Diagnostic Lab Test
+TXN0202,2025-03-24,Expense,Entertainment,951.18,UPI,Savings Account,Movie Ticket Booking
+TXN0203,2025-03-24,Expense,Other,189.76,Credit Card,Credit Card,ATM Convenience Fee
+TXN0204,2025-03-24,Expense,Shopping,3591.67,UPI,Savings Account,Seasonal Apparel Purchase
+TXN0205,2025-03-24,Expense,Shopping,986.45,UPI,Savings Account,Home Household Supplies
+TXN0206,2025-03-25,Expense,Education,2503.57,Credit Card,Credit Card,Stationery and Notebooks
+TXN0207,2025-03-25,Expense,Shopping,1788.41,Credit Card,Credit Card,Home Household Supplies
+TXN0208,2025-03-25,Expense,Shopping,2237.26,Cash,Cash Wallet,Online Electronics Accessory
+TXN0209,2025-03-26,Expense,Bills,1402.09,Debit Card,Savings Account,Electricity Bill Payment
+TXN0210,2025-03-26,Expense,Transportation,716.34,Cash,Cash Wallet,Auto Rickshaw Ride
+TXN0211,2025-03-27,Expense,Entertainment,439.29,Credit Card,Credit Card,Movie Ticket Booking
+TXN0212,2025-03-27,Expense,Food,164.03,UPI,Savings Account,Online Food Order
+TXN0213,2025-03-28,Expense,Shopping,703.13,Credit Card,Credit Card,Online Electronics Accessory
+TXN0214,2025-03-28,Expense,Transportation,708.12,UPI,Savings Account,City Bus Pass
+TXN0215,2025-03-29,Expense,Bills,2390.93,Debit Card,Savings Account,Water and Maintenance Charge
+TXN0216,2025-03-29,Expense,Bills,418.52,Debit Card,Savings Account,Broadband Internet Bill
+TXN0217,2025-03-29,Expense,Education,892.0,UPI,Savings Account,Stationery and Notebooks
+TXN0218,2025-03-29,Expense,Food,88.61,UPI,Savings Account,Restaurant Dinner
+TXN0219,2025-03-30,Expense,Food,258.21,Debit Card,Savings Account,Bakery and Dairy Items
+TXN0220,2025-04-01,Expense,Healthcare,1327.49,Debit Card,Savings Account,Medical Pharmacy Medicines
+TXN0221,2025-04-01,Expense,Shopping,715.94,UPI,Savings Account,Online Electronics Accessory
+TXN0222,2025-04-01,Expense,Transportation,448.56,UPI,Savings Account,City Bus Pass
+TXN0223,2025-04-02,Expense,Food,101.25,UPI,Savings Account,Grocery Store Purchase
+TXN0224,2025-04-02,Expense,Shopping,1778.05,Credit Card,Credit Card,Personal Care Essentials
+TXN0225,2025-04-03,Income,Salary,57560.59,Net Banking,Savings Account,Monthly Salary Credit
+TXN0226,2025-04-03,Expense,Bills,11500.0,Net Banking,Savings Account,Monthly House Rent
+TXN0227,2025-04-03,Expense,Education,2190.7,UPI,Savings Account,Technical Workshop Registration
+TXN0228,2025-04-03,Expense,Education,1554.83,UPI,Savings Account,Stationery and Notebooks
+TXN0229,2025-04-03,Expense,Shopping,2203.74,UPI,Savings Account,Home Household Supplies
+TXN0230,2025-04-03,Expense,Transportation,61.08,Cash,Cash Wallet,Metro Card Recharge
+TXN0231,2025-04-04,Expense,Education,355.74,UPI,Savings Account,Stationery and Notebooks
+TXN0232,2025-04-04,Expense,Entertainment,220.68,Credit Card,Credit Card,Music App Subscription
+TXN0233,2025-04-04,Expense,Food,1186.85,UPI,Savings Account,Bakery and Dairy Items
+TXN0234,2025-04-04,Expense,Food,210.57,Cash,Cash Wallet,Bakery and Dairy Items
+TXN0235,2025-04-04,Expense,Shopping,1126.86,Credit Card,Credit Card,Online Electronics Accessory
+TXN0236,2025-04-05,Expense,Food,681.64,UPI,Savings Account,Fresh Vegetables and Fruits
+TXN0237,2025-04-05,Expense,Healthcare,1985.35,UPI,Savings Account,First Aid and Vitamins
+TXN0238,2025-04-05,Expense,Transportation,685.89,Cash,Cash Wallet,Two-Wheeler Fuel Refill
+TXN0239,2025-04-06,Income,Freelancing,9820.97,UPI,Savings Account,Part-time Technical Writing Payment
+TXN0240,2025-04-06,Expense,Bills,1998.43,Debit Card,Savings Account,Broadband Internet Bill
+TXN0241,2025-04-06,Expense,Other,1317.29,UPI,Savings Account,Courier and Postage Charge
+TXN0242,2025-04-06,Expense,Shopping,1107.46,UPI,Savings Account,Home Household Supplies
+TXN0243,2025-04-07,Income,Freelancing,12226.38,UPI,Savings Account,Part-time Technical Writing Payment
+TXN0244,2025-04-07,Expense,Transportation,361.8,Cash,Cash Wallet,Train Ticket Booking
+TXN0245,2025-04-07,Expense,Transportation,505.07,Cash,Cash Wallet,City Bus Pass
+TXN0246,2025-04-08,Expense,Food,892.91,Cash,Cash Wallet,Coffee Shop Snack
+TXN0247,2025-04-09,Expense,Food,206.06,Cash,Cash Wallet,Campus Canteen Lunch
+TXN0248,2025-04-09,Expense,Food,557.31,UPI,Savings Account,Online Food Order
+TXN0249,2025-04-11,Expense,Food,178.8,UPI,Savings Account,Fresh Vegetables and Fruits
+TXN0250,2025-04-12,Expense,Education,2563.04,UPI,Savings Account,Reference Textbook Purchase
+TXN0251,2025-04-13,Expense,Bills,689.05,Credit Card,Credit Card,Water and Maintenance Charge
+TXN0252,2025-04-13,Expense,Food,557.98,Cash,Cash Wallet,Coffee Shop Snack
+TXN0253,2025-04-13,Expense,Food,515.55,Credit Card,Credit Card,Coffee Shop Snack
+TXN0254,2025-04-14,Expense,Entertainment,609.45,Credit Card,Credit Card,Movie Ticket Booking
+TXN0255,2025-04-14,Expense,Food,1213.94,Cash,Cash Wallet,Restaurant Dinner
+TXN0256,2025-04-15,Expense,Bills,962.77,Net Banking,Savings Account,Cooking Gas Cylinder Refill
+TXN0257,2025-04-16,Expense,Food,173.66,UPI,Savings Account,Campus Canteen Lunch
+TXN0258,2025-04-16,Expense,Food,782.86,UPI,Savings Account,Bakery and Dairy Items
+TXN0259,2025-04-16,Expense,Shopping,1129.1,Debit Card,Savings Account,Online Electronics Accessory
+TXN0260,2025-04-16,Expense,Transportation,614.82,UPI,Savings Account,Metro Card Recharge
+TXN0261,2025-04-16,Expense,Transportation,255.76,Debit Card,Savings Account,City Bus Pass
+TXN0262,2025-04-18,Expense,Bills,1806.07,UPI,Savings Account,Electricity Bill Payment
+TXN0263,2025-04-18,Expense,Food,562.71,UPI,Savings Account,Online Food Order
+TXN0264,2025-04-18,Expense,Transportation,66.19,UPI,Savings Account,Auto Rickshaw Ride
+TXN0265,2025-04-19,Expense,Food,1206.96,Debit Card,Savings Account,Online Food Order
+TXN0266,2025-04-19,Expense,Food,801.6,Cash,Cash Wallet,Bakery and Dairy Items
+TXN0267,2025-04-19,Expense,Transportation,557.53,Cash,Cash Wallet,Auto Rickshaw Ride
+TXN0268,2025-04-20,Expense,Food,1175.17,Credit Card,Credit Card,Grocery Store Purchase
+TXN0269,2025-04-20,Expense,Food,1037.42,Cash,Cash Wallet,Fresh Vegetables and Fruits
+TXN0270,2025-04-21,Expense,Education,1668.69,UPI,Savings Account,Technical Workshop Registration
+TXN0271,2025-04-21,Expense,Other,872.97,UPI,Savings Account,Charity Donation
+TXN0272,2025-04-21,Expense,Shopping,513.05,Credit Card,Credit Card,Personal Care Essentials
+TXN0273,2025-04-21,Expense,Shopping,1512.98,UPI,Savings Account,Online Electronics Accessory
+TXN0274,2025-04-21,Expense,Transportation,489.35,Cash,Cash Wallet,Two-Wheeler Fuel Refill
+TXN0275,2025-04-21,Expense,Transportation,112.04,UPI,Savings Account,Metro Card Recharge
+TXN0276,2025-04-22,Expense,Entertainment,1303.49,UPI,Savings Account,Streaming Subscription Renewal
+TXN0277,2025-04-22,Expense,Food,854.44,Debit Card,Savings Account,Campus Canteen Lunch
+TXN0278,2025-04-22,Expense,Food,1110.04,UPI,Savings Account,Restaurant Dinner
+TXN0279,2025-04-22,Expense,Shopping,3825.02,UPI,Savings Account,Personal Care Essentials
+TXN0280,2025-04-22,Expense,Transportation,599.78,UPI,Savings Account,Train Ticket Booking
+TXN0281,2025-04-23,Income,Freelancing,14373.14,Net Banking,Savings Account,Freelance Data Analytics Project
+TXN0282,2025-04-23,Expense,Food,213.5,UPI,Savings Account,Bakery and Dairy Items
+TXN0283,2025-04-23,Expense,Food,296.66,UPI,Savings Account,Grocery Store Purchase
+TXN0284,2025-04-23,Expense,Other,1296.06,Net Banking,Savings Account,Courier and Postage Charge
+TXN0285,2025-04-24,Expense,Food,376.79,Cash,Cash Wallet,Fresh Vegetables and Fruits
+TXN0286,2025-04-24,Expense,Healthcare,2557.33,Net Banking,Savings Account,General Physician Consultation
+TXN0287,2025-04-24,Expense,Shopping,2957.56,UPI,Savings Account,Clothing and Footwear
+TXN0288,2025-04-24,Expense,Transportation,546.65,Cash,Cash Wallet,Auto Rickshaw Ride
+TXN0289,2025-04-26,Expense,Shopping,2388.74,UPI,Savings Account,Online Electronics Accessory
+TXN0290,2025-04-27,Expense,Entertainment,1215.89,Cash,Cash Wallet,Weekend Outing with Friends
+TXN0291,2025-04-27,Expense,Food,1202.27,Credit Card,Credit Card,Fresh Vegetables and Fruits
+TXN0292,2025-04-27,Expense,Shopping,2790.8,UPI,Savings Account,Seasonal Apparel Purchase
+TXN0293,2025-04-28,Expense,Food,776.4,Cash,Cash Wallet,Online Food Order
+TXN0294,2025-04-28,Expense,Transportation,268.58,Cash,Cash Wallet,Cab Commute
+TXN0295,2025-04-29,Expense,Entertainment,1337.26,Debit Card,Savings Account,Weekend Outing with Friends
+TXN0296,2025-04-29,Expense,Other,595.2,Debit Card,Savings Account,Courier and Postage Charge
+TXN0297,2025-04-29,Expense,Transportation,104.57,Cash,Cash Wallet,Metro Card Recharge
+TXN0298,2025-04-30,Expense,Food,941.95,Debit Card,Savings Account,Online Food Order
+TXN0299,2025-04-30,Expense,Food,983.36,Debit Card,Savings Account,Restaurant Dinner
+TXN0300,2025-04-30,Expense,Shopping,3573.92,Debit Card,Savings Account,Home Household Supplies
+TXN0301,2025-05-01,Income,Salary,53363.43,Net Banking,Savings Account,Employer Payroll Deposit
+TXN0302,2025-05-01,Expense,Food,503.32,Credit Card,Credit Card,Fresh Vegetables and Fruits
+TXN0303,2025-05-01,Expense,Food,1201.89,UPI,Savings Account,Online Food Order
+TXN0304,2025-05-02,Expense,Bills,1292.31,UPI,Savings Account,Water and Maintenance Charge
+TXN0305,2025-05-02,Expense,Food,908.47,UPI,Savings Account,Bakery and Dairy Items
+TXN0306,2025-05-02,Expense,Transportation,413.46,UPI,Savings Account,Train Ticket Booking
+TXN0307,2025-05-02,Expense,Transportation,672.46,Cash,Cash Wallet,Metro Card Recharge
+TXN0308,2025-05-03,Expense,Bills,11500.0,Net Banking,Savings Account,Monthly House Rent
+TXN0309,2025-05-03,Expense,Entertainment,1103.61,Cash,Cash Wallet,Music App Subscription
+TXN0310,2025-05-04,Expense,Transportation,505.03,Cash,Cash Wallet,Two-Wheeler Fuel Refill
+TXN0311,2025-05-04,Expense,Transportation,661.58,UPI,Savings Account,City Bus Pass
+TXN0312,2025-05-05,Expense,Education,1829.53,Cash,Cash Wallet,Technical Workshop Registration
+TXN0313,2025-05-05,Expense,Food,432.11,UPI,Savings Account,Online Food Order
+TXN0314,2025-05-05,Expense,Food,123.26,Cash,Cash Wallet,Fresh Vegetables and Fruits
+TXN0315,2025-05-05,Expense,Transportation,643.83,UPI,Savings Account,Two-Wheeler Fuel Refill
+TXN0316,2025-05-06,Expense,Food,237.43,Cash,Cash Wallet,Restaurant Dinner
+TXN0317,2025-05-06,Expense,Food,417.14,Cash,Cash Wallet,Restaurant Dinner
+TXN0318,2025-05-06,Expense,Transportation,106.83,UPI,Savings Account,Two-Wheeler Fuel Refill
+TXN0319,2025-05-07,Expense,Shopping,3437.93,UPI,Savings Account,Online Electronics Accessory
+TXN0320,2025-05-07,Expense,Transportation,419.64,UPI,Savings Account,Cab Commute
+TXN0321,2025-05-08,Expense,Entertainment,714.41,Credit Card,Credit Card,Weekend Outing with Friends
+TXN0322,2025-05-08,Expense,Food,249.8,UPI,Savings Account,Fresh Vegetables and Fruits
+TXN0323,2025-05-08,Expense,Food,558.28,UPI,Savings Account,Campus Canteen Lunch
+TXN0324,2025-05-08,Expense,Food,844.52,Cash,Cash Wallet,Campus Canteen Lunch
+TXN0325,2025-05-08,Expense,Other,328.48,Debit Card,Savings Account,Courier and Postage Charge
+TXN0326,2025-05-09,Expense,Education,3049.13,Net Banking,Savings Account,Technical Workshop Registration
+TXN0327,2025-05-09,Expense,Food,983.25,UPI,Savings Account,Online Food Order
+TXN0328,2025-05-09,Expense,Healthcare,1022.24,Cash,Cash Wallet,Medical Pharmacy Medicines
+TXN0329,2025-05-09,Expense,Shopping,3124.68,UPI,Savings Account,Backpack and Accessories
+TXN0330,2025-05-09,Expense,Transportation,82.63,UPI,Savings Account,Cab Commute
+TXN0331,2025-05-10,Income,Freelancing,5265.81,Net Banking,Savings Account,Freelance Consulting Fee
+TXN0332,2025-05-10,Expense,Food,985.96,Cash,Cash Wallet,Coffee Shop Snack
+TXN0333,2025-05-10,Expense,Transportation,467.71,Credit Card,Credit Card,Two-Wheeler Fuel Refill
+TXN0334,2025-05-10,Expense,Transportation,158.02,UPI,Savings Account,Train Ticket Booking
+TXN0335,2025-05-11,Expense,Shopping,3195.09,Debit Card,Savings Account,Online Electronics Accessory
+TXN0336,2025-05-12,Expense,Education,2527.72,Cash,Cash Wallet,Exam Registration Fee
+TXN0337,2025-05-12,Expense,Shopping,504.58,Cash,Cash Wallet,Backpack and Accessories
+TXN0338,2025-05-13,Expense,Food,200.51,UPI,Savings Account,Bakery and Dairy Items
+TXN0339,2025-05-13,Expense,Transportation,285.68,UPI,Savings Account,Metro Card Recharge
+TXN0340,2025-05-14,Expense,Food,1021.1,UPI,Savings Account,Restaurant Dinner
+TXN0341,2025-05-14,Expense,Food,139.11,UPI,Savings Account,Coffee Shop Snack
+TXN0342,2025-05-14,Expense,Food,714.57,UPI,Savings Account,Bakery and Dairy Items
+TXN0343,2025-05-14,Expense,Other,1284.23,UPI,Savings Account,Miscellaneous Personal Expense
+TXN0344,2025-05-15,Expense,Food,541.13,UPI,Savings Account,Campus Canteen Lunch
+TXN0345,2025-05-15,Expense,Transportation,236.93,UPI,Savings Account,Cab Commute
+TXN0346,2025-05-15,Expense,Transportation,338.47,UPI,Savings Account,Train Ticket Booking
+TXN0347,2025-05-15,Expense,Transportation,67.05,Cash,Cash Wallet,Metro Card Recharge
+TXN0348,2025-05-16,Expense,Transportation,304.1,Credit Card,Credit Card,Cab Commute
+TXN0349,2025-05-17,Expense,Food,209.51,Cash,Cash Wallet,Campus Canteen Lunch
+TXN0350,2025-05-17,Expense,Healthcare,952.3,Net Banking,Savings Account,Diagnostic Lab Test
+TXN0351,2025-05-18,Expense,Shopping,2288.99,UPI,Savings Account,Home Household Supplies
+TXN0352,2025-05-18,Expense,Transportation,129.37,Cash,Cash Wallet,Train Ticket Booking
+TXN0353,2025-05-18,Expense,Transportation,104.79,UPI,Savings Account,Auto Rickshaw Ride
+TXN0354,2025-05-19,Income,Freelancing,11155.02,UPI,Savings Account,Part-time Technical Writing Payment
+TXN0355,2025-05-19,Expense,Food,1205.42,UPI,Savings Account,Coffee Shop Snack
+TXN0356,2025-05-20,Expense,Food,789.04,UPI,Savings Account,Bakery and Dairy Items
+TXN0357,2025-05-21,Expense,Entertainment,734.9,UPI,Savings Account,Music App Subscription
+TXN0358,2025-05-22,Expense,Bills,1412.66,Net Banking,Savings Account,Broadband Internet Bill
+TXN0359,2025-05-22,Expense,Food,122.31,UPI,Savings Account,Campus Canteen Lunch
+TXN0360,2025-05-22,Expense,Food,196.84,Cash,Cash Wallet,Fresh Vegetables and Fruits
+TXN0361,2025-05-22,Expense,Other,667.72,Cash,Cash Wallet,Courier and Postage Charge
+TXN0362,2025-05-23,Expense,Shopping,3281.52,Credit Card,Credit Card,Seasonal Apparel Purchase
+TXN0363,2025-05-25,Expense,Entertainment,1306.49,UPI,Savings Account,Music App Subscription
+TXN0364,2025-05-25,Expense,Entertainment,960.01,UPI,Savings Account,Indoor Games and Bowling
+TXN0365,2025-05-25,Expense,Food,1075.82,UPI,Savings Account,Coffee Shop Snack
+TXN0366,2025-05-25,Expense,Food,882.32,Cash,Cash Wallet,Bakery and Dairy Items
+TXN0367,2025-05-25,Expense,Food,237.21,UPI,Savings Account,Campus Canteen Lunch
+TXN0368,2025-05-25,Expense,Transportation,153.07,UPI,Savings Account,Metro Card Recharge
+TXN0369,2025-05-26,Income,Freelancing,14431.57,Net Banking,Savings Account,Freelance Data Analytics Project
+TXN0370,2025-05-26,Expense,Entertainment,1174.63,UPI,Savings Account,Music App Subscription
+TXN0371,2025-05-26,Expense,Other,601.74,UPI,Savings Account,ATM Convenience Fee
+TXN0372,2025-05-26,Expense,Transportation,146.45,Cash,Cash Wallet,Auto Rickshaw Ride
+TXN0373,2025-05-27,Expense,Bills,1162.04,UPI,Savings Account,Electricity Bill Payment
+TXN0374,2025-05-27,Expense,Food,401.55,UPI,Savings Account,Restaurant Dinner
+TXN0375,2025-05-27,Expense,Food,190.06,UPI,Savings Account,Bakery and Dairy Items
+TXN0376,2025-05-27,Expense,Healthcare,385.26,UPI,Savings Account,General Physician Consultation
+TXN0377,2025-05-27,Expense,Shopping,3328.82,UPI,Savings Account,Backpack and Accessories
+TXN0378,2025-05-28,Expense,Food,391.07,Debit Card,Savings Account,Restaurant Dinner
+TXN0379,2025-05-28,Expense,Food,256.29,UPI,Savings Account,Bakery and Dairy Items
+TXN0380,2025-05-28,Expense,Transportation,692.5,UPI,Savings Account,Auto Rickshaw Ride
+TXN0381,2025-05-28,Expense,Transportation,362.15,Cash,Cash Wallet,Two-Wheeler Fuel Refill
+TXN0382,2025-05-29,Expense,Transportation,259.82,Debit Card,Savings Account,Cab Commute
+TXN0383,2025-05-29,Expense,Transportation,402.64,Cash,Cash Wallet,City Bus Pass
+TXN0384,2025-05-30,Expense,Shopping,1474.43,Credit Card,Credit Card,Seasonal Apparel Purchase
+TXN0385,2025-05-30,Expense,Transportation,225.46,Debit Card,Savings Account,Cab Commute
+TXN0386,2025-05-31,Expense,Shopping,539.63,UPI,Savings Account,Clothing and Footwear
+TXN0387,2025-05-31,Expense,Shopping,1752.14,Credit Card,Credit Card,Backpack and Accessories
+TXN0388,2025-05-31,Expense,Transportation,130.95,UPI,Savings Account,Metro Card Recharge
+TXN0389,2025-06-01,Expense,Bills,2098.87,Credit Card,Credit Card,Electricity Bill Payment
+TXN0390,2025-06-01,Expense,Food,275.36,Debit Card,Savings Account,Online Food Order
+TXN0391,2025-06-01,Expense,Food,1157.54,UPI,Savings Account,Coffee Shop Snack
+TXN0392,2025-06-02,Expense,Bills,1675.18,UPI,Savings Account,Cooking Gas Cylinder Refill
+TXN0393,2025-06-02,Expense,Food,485.84,UPI,Savings Account,Coffee Shop Snack
+TXN0394,2025-06-02,Expense,Food,247.34,UPI,Savings Account,Campus Canteen Lunch
+TXN0395,2025-06-03,Income,Salary,55789.99,Net Banking,Savings Account,Monthly Salary Credit
+TXN0396,2025-06-03,Expense,Education,3157.34,UPI,Savings Account,Stationery and Notebooks
+TXN0397,2025-06-03,Expense,Food,905.33,Cash,Cash Wallet,Restaurant Dinner
+TXN0398,2025-06-03,Expense,Food,299.07,UPI,Savings Account,Restaurant Dinner
+TXN0399,2025-06-04,Expense,Bills,11500.0,Net Banking,Savings Account,Monthly House Rent
+TXN0400,2025-06-04,Expense,Food,376.23,Cash,Cash Wallet,Campus Canteen Lunch
+TXN0401,2025-06-04,Expense,Healthcare,2175.69,Debit Card,Savings Account,Diagnostic Lab Test
+TXN0402,2025-06-04,Expense,Transportation,161.7,Debit Card,Savings Account,Metro Card Recharge
+TXN0403,2025-06-04,Expense,Transportation,610.43,Credit Card,Credit Card,City Bus Pass
+TXN0404,2025-06-04,Expense,Transportation,100.07,Debit Card,Savings Account,Two-Wheeler Fuel Refill
+TXN0405,2025-06-05,Income,Other,2729.68,UPI,Savings Account,Family Gift Transfer
+TXN0406,2025-06-05,Expense,Food,396.53,Cash,Cash Wallet,Campus Canteen Lunch
+TXN0407,2025-06-05,Expense,Food,209.39,UPI,Savings Account,Coffee Shop Snack
+TXN0408,2025-06-05,Expense,Food,843.35,UPI,Savings Account,Restaurant Dinner
+TXN0409,2025-06-05,Expense,Transportation,730.14,Debit Card,Savings Account,Two-Wheeler Fuel Refill
+TXN0410,2025-06-06,Expense,Healthcare,1698.09,Debit Card,Savings Account,Diagnostic Lab Test
+TXN0411,2025-06-06,Expense,Transportation,493.67,UPI,Savings Account,Train Ticket Booking
+TXN0412,2025-06-08,Expense,Bills,2134.98,UPI,Savings Account,Mobile Postpaid Recharge
+TXN0413,2025-06-09,Expense,Food,586.58,Cash,Cash Wallet,Campus Canteen Lunch
+TXN0414,2025-06-09,Expense,Other,706.96,UPI,Savings Account,ATM Convenience Fee
+TXN0415,2025-06-09,Expense,Transportation,718.71,Cash,Cash Wallet,Cab Commute
+TXN0416,2025-06-10,Expense,Bills,932.93,Net Banking,Savings Account,Mobile Postpaid Recharge
+TXN0417,2025-06-10,Expense,Food,109.09,UPI,Savings Account,Coffee Shop Snack
+TXN0418,2025-06-10,Expense,Healthcare,499.69,Debit Card,Savings Account,Dental Checkup
+TXN0419,2025-06-11,Expense,Education,1024.26,Cash,Cash Wallet,Exam Registration Fee
+TXN0420,2025-06-11,Expense,Other,253.91,Debit Card,Savings Account,Courier and Postage Charge
+TXN0421,2025-06-11,Expense,Shopping,510.21,Credit Card,Credit Card,Personal Care Essentials
+TXN0422,2025-06-12,Expense,Bills,1640.72,UPI,Savings Account,Electricity Bill Payment
+TXN0423,2025-06-12,Expense,Food,1077.75,Debit Card,Savings Account,Fresh Vegetables and Fruits
+TXN0424,2025-06-12,Expense,Transportation,266.68,Cash,Cash Wallet,Two-Wheeler Fuel Refill
+TXN0425,2025-06-13,Expense,Bills,1638.24,Net Banking,Savings Account,Broadband Internet Bill
+TXN0426,2025-06-13,Expense,Food,365.09,Credit Card,Credit Card,Coffee Shop Snack
+TXN0427,2025-06-13,Expense,Transportation,141.87,UPI,Savings Account,Metro Card Recharge
+TXN0428,2025-06-14,Expense,Food,224.93,Cash,Cash Wallet,Fresh Vegetables and Fruits
+TXN0429,2025-06-14,Expense,Transportation,414.25,UPI,Savings Account,Auto Rickshaw Ride
+TXN0430,2025-06-15,Expense,Bills,1961.46,UPI,Savings Account,Electricity Bill Payment
+TXN0431,2025-06-15,Expense,Food,594.9,Cash,Cash Wallet,Bakery and Dairy Items
+TXN0432,2025-06-15,Expense,Shopping,4043.43,Credit Card,Credit Card,Clothing and Footwear
+TXN0433,2025-06-16,Expense,Food,1176.07,Debit Card,Savings Account,Bakery and Dairy Items
+TXN0434,2025-06-16,Expense,Food,845.3,UPI,Savings Account,Bakery and Dairy Items
+TXN0435,2025-06-16,Expense,Healthcare,2007.9,UPI,Savings Account,General Physician Consultation
+TXN0436,2025-06-18,Expense,Food,955.87,UPI,Savings Account,Campus Canteen Lunch
+TXN0437,2025-06-18,Expense,Food,436.23,Cash,Cash Wallet,Campus Canteen Lunch
+TXN0438,2025-06-18,Expense,Transportation,527.62,UPI,Savings Account,City Bus Pass
+TXN0439,2025-06-19,Income,Freelancing,13597.05,Net Banking,Savings Account,Freelance Consulting Fee
+TXN0440,2025-06-19,Expense,Bills,1028.9,Net Banking,Savings Account,Electricity Bill Payment
+TXN0441,2025-06-20,Expense,Entertainment,932.31,Debit Card,Savings Account,Weekend Outing with Friends
+TXN0442,2025-06-20,Expense,Transportation,351.74,UPI,Savings Account,Auto Rickshaw Ride
+TXN0443,2025-06-20,Expense,Transportation,711.95,Cash,Cash Wallet,Cab Commute
+TXN0444,2025-06-21,Expense,Bills,2306.0,UPI,Savings Account,Broadband Internet Bill
+TXN0445,2025-06-21,Expense,Shopping,1527.93,Debit Card,Savings Account,Online Electronics Accessory
+TXN0446,2025-06-22,Expense,Shopping,2427.18,Credit Card,Credit Card,Home Household Supplies
+TXN0447,2025-06-22,Expense,Transportation,159.73,Cash,Cash Wallet,Two-Wheeler Fuel Refill
+TXN0448,2025-06-23,Expense,Food,1095.25,UPI,Savings Account,Fresh Vegetables and Fruits
+TXN0449,2025-06-23,Expense,Food,219.48,Credit Card,Credit Card,Grocery Store Purchase
+TXN0450,2025-06-24,Expense,Food,1136.1,UPI,Savings Account,Grocery Store Purchase
+TXN0451,2025-06-24,Expense,Food,503.0,Cash,Cash Wallet,Restaurant Dinner
+TXN0452,2025-06-24,Expense,Food,682.06,UPI,Savings Account,Online Food Order
+TXN0453,2025-06-24,Expense,Other,1099.2,Debit Card,Savings Account,Miscellaneous Personal Expense
+TXN0454,2025-06-24,Expense,Shopping,3309.29,UPI,Savings Account,Online Electronics Accessory
+TXN0455,2025-06-25,Expense,Bills,2237.65,Debit Card,Savings Account,Electricity Bill Payment
+TXN0456,2025-06-25,Expense,Food,604.45,Debit Card,Savings Account,Fresh Vegetables and Fruits
+TXN0457,2025-06-26,Income,Freelancing,8754.31,Net Banking,Savings Account,Freelance Data Analytics Project
+TXN0458,2025-06-27,Expense,Food,1015.85,UPI,Savings Account,Campus Canteen Lunch
+TXN0459,2025-06-27,Expense,Transportation,571.49,UPI,Savings Account,Auto Rickshaw Ride
+TXN0460,2025-06-28,Expense,Entertainment,364.53,Credit Card,Credit Card,Music App Subscription
+TXN0461,2025-06-29,Expense,Food,451.63,UPI,Savings Account,Campus Canteen Lunch
+TXN0462,2025-06-30,Expense,Bills,2101.07,Debit Card,Savings Account,Cooking Gas Cylinder Refill
+TXN0463,2025-06-30,Expense,Entertainment,434.81,Credit Card,Credit Card,Streaming Subscription Renewal
+TXN0464,2025-06-30,Expense,Food,1047.79,Debit Card,Savings Account,Restaurant Dinner
+TXN0465,2025-06-30,Expense,Food,521.33,UPI,Savings Account,Campus Canteen Lunch
+TXN0466,2025-07-01,Income,Salary,57358.73,Net Banking,Savings Account,Monthly Salary Credit
+TXN0467,2025-07-01,Expense,Entertainment,353.92,Debit Card,Savings Account,Indoor Games and Bowling
+TXN0468,2025-07-01,Expense,Other,887.21,Debit Card,Savings Account,Courier and Postage Charge
+TXN0469,2025-07-01,Expense,Other,1032.97,Credit Card,Credit Card,Courier and Postage Charge
+TXN0470,2025-07-01,Expense,Shopping,1065.2,UPI,Savings Account,Backpack and Accessories
+TXN0471,2025-07-02,Expense,Food,892.29,Credit Card,Credit Card,Campus Canteen Lunch
+TXN0472,2025-07-02,Expense,Healthcare,2433.59,UPI,Savings Account,Diagnostic Lab Test
+TXN0473,2025-07-02,Expense,Transportation,316.08,UPI,Savings Account,Auto Rickshaw Ride
+TXN0474,2025-07-03,Expense,Shopping,1566.33,Debit Card,Savings Account,Backpack and Accessories
+TXN0475,2025-07-03,Expense,Transportation,174.39,UPI,Savings Account,City Bus Pass
+TXN0476,2025-07-04,Expense,Food,994.11,UPI,Savings Account,Campus Canteen Lunch
+TXN0477,2025-07-04,Expense,Food,1238.68,UPI,Savings Account,Grocery Store Purchase
+TXN0478,2025-07-04,Expense,Food,870.11,Cash,Cash Wallet,Grocery Store Purchase
+TXN0479,2025-07-04,Expense,Transportation,263.79,UPI,Savings Account,Two-Wheeler Fuel Refill
+TXN0480,2025-07-05,Expense,Bills,11500.0,Net Banking,Savings Account,Monthly House Rent
+TXN0481,2025-07-05,Expense,Food,109.04,Cash,Cash Wallet,Restaurant Dinner
+TXN0482,2025-07-05,Expense,Food,354.41,UPI,Savings Account,Restaurant Dinner
+TXN0483,2025-07-05,Expense,Food,1129.84,Cash,Cash Wallet,Grocery Store Purchase
+TXN0484,2025-07-05,Expense,Shopping,3174.95,Credit Card,Credit Card,Home Household Supplies
+TXN0485,2025-07-05,Expense,Shopping,368.25,Credit Card,Credit Card,Clothing and Footwear
+TXN0486,2025-07-06,Expense,Food,347.06,UPI,Savings Account,Restaurant Dinner
+TXN0487,2025-07-06,Expense,Transportation,603.34,UPI,Savings Account,City Bus Pass
+TXN0488,2025-07-07,Expense,Food,628.45,Cash,Cash Wallet,Restaurant Dinner
+TXN0489,2025-07-07,Expense,Transportation,257.86,UPI,Savings Account,Train Ticket Booking
+TXN0490,2025-07-08,Expense,Food,757.69,Cash,Cash Wallet,Bakery and Dairy Items
+TXN0491,2025-07-08,Expense,Food,840.32,UPI,Savings Account,Campus Canteen Lunch
+TXN0492,2025-07-08,Expense,Transportation,332.6,Credit Card,Credit Card,City Bus Pass
+TXN0493,2025-07-09,Income,Freelancing,10100.65,Net Banking,Savings Account,Part-time Technical Writing Payment
+TXN0494,2025-07-09,Expense,Entertainment,1056.89,Debit Card,Savings Account,Movie Ticket Booking
+TXN0495,2025-07-09,Expense,Food,910.99,UPI,Savings Account,Campus Canteen Lunch
+TXN0496,2025-07-09,Expense,Transportation,459.29,UPI,Savings Account,Auto Rickshaw Ride
+TXN0497,2025-07-10,Expense,Food,97.18,Cash,Cash Wallet,Online Food Order
+TXN0498,2025-07-10,Expense,Other,167.89,Cash,Cash Wallet,Charity Donation
+TXN0499,2025-07-10,Expense,Transportation,143.54,UPI,Savings Account,Auto Rickshaw Ride
+TXN0500,2025-07-11,Income,Freelancing,13840.6,UPI,Savings Account,Dashboard Prototype Freelance Payout
+TXN0501,2025-07-11,Expense,Food,467.94,UPI,Savings Account,Coffee Shop Snack
+TXN0502,2025-07-11,Expense,Other,445.46,Debit Card,Savings Account,Charity Donation
+TXN0503,2025-07-12,Expense,Entertainment,345.88,Credit Card,Credit Card,Indoor Games and Bowling
+TXN0504,2025-07-12,Expense,Food,898.74,Cash,Cash Wallet,Grocery Store Purchase
+TXN0505,2025-07-12,Expense,Food,92.55,UPI,Savings Account,Bakery and Dairy Items
+TXN0506,2025-07-12,Expense,Shopping,980.44,UPI,Savings Account,Personal Care Essentials
+TXN0507,2025-07-12,Expense,Shopping,3879.87,Credit Card,Credit Card,Home Household Supplies
+TXN0508,2025-07-13,Expense,Entertainment,1208.28,Debit Card,Savings Account,Streaming Subscription Renewal
+TXN0509,2025-07-13,Expense,Food,1165.52,UPI,Savings Account,Restaurant Dinner
+TXN0510,2025-07-13,Expense,Other,649.37,UPI,Savings Account,Miscellaneous Personal Expense
+TXN0511,2025-07-13,Expense,Shopping,1292.47,Credit Card,Credit Card,Clothing and Footwear
+TXN0512,2025-07-13,Expense,Shopping,1149.71,Credit Card,Credit Card,Home Household Supplies
+TXN0513,2025-07-14,Expense,Food,195.96,UPI,Savings Account,Online Food Order
+TXN0514,2025-07-14,Expense,Food,948.95,UPI,Savings Account,Campus Canteen Lunch
+TXN0515,2025-07-15,Expense,Entertainment,304.7,UPI,Savings Account,Music App Subscription
+TXN0516,2025-07-15,Expense,Transportation,126.42,UPI,Savings Account,Train Ticket Booking
+TXN0517,2025-07-16,Expense,Food,743.32,UPI,Savings Account,Grocery Store Purchase
+TXN0518,2025-07-16,Expense,Transportation,411.79,Cash,Cash Wallet,Train Ticket Booking
+TXN0519,2025-07-17,Expense,Transportation,245.16,Debit Card,Savings Account,Cab Commute
+TXN0520,2025-07-17,Expense,Transportation,241.07,UPI,Savings Account,Train Ticket Booking
+TXN0521,2025-07-18,Expense,Bills,2309.8,Credit Card,Credit Card,Electricity Bill Payment
+TXN0522,2025-07-18,Expense,Shopping,3119.93,Cash,Cash Wallet,Online Electronics Accessory
+TXN0523,2025-07-19,Expense,Shopping,4018.66,UPI,Savings Account,Personal Care Essentials
+TXN0524,2025-07-19,Expense,Shopping,854.77,UPI,Savings Account,Backpack and Accessories
+TXN0525,2025-07-20,Expense,Food,523.97,UPI,Savings Account,Campus Canteen Lunch
+TXN0526,2025-07-21,Expense,Entertainment,332.93,UPI,Savings Account,Indoor Games and Bowling
+TXN0527,2025-07-21,Expense,Food,202.83,UPI,Savings Account,Coffee Shop Snack
+TXN0528,2025-07-21,Expense,Other,706.94,Debit Card,Savings Account,Miscellaneous Personal Expense
+TXN0529,2025-07-21,Expense,Transportation,365.0,UPI,Savings Account,City Bus Pass
+TXN0530,2025-07-21,Expense,Transportation,461.0,UPI,Savings Account,City Bus Pass
+TXN0531,2025-07-23,Expense,Bills,1015.07,Net Banking,Savings Account,Electricity Bill Payment
+TXN0532,2025-07-23,Expense,Entertainment,938.83,Credit Card,Credit Card,Movie Ticket Booking
+TXN0533,2025-07-23,Expense,Entertainment,798.31,Debit Card,Savings Account,Indoor Games and Bowling
+TXN0534,2025-07-23,Expense,Shopping,2876.64,Credit Card,Credit Card,Clothing and Footwear
+TXN0535,2025-07-23,Expense,Shopping,1136.93,Debit Card,Savings Account,Home Household Supplies
+TXN0536,2025-07-24,Expense,Food,727.69,UPI,Savings Account,Coffee Shop Snack
+TXN0537,2025-07-24,Expense,Other,932.33,Cash,Cash Wallet,ATM Convenience Fee
+TXN0538,2025-07-24,Expense,Shopping,748.1,Credit Card,Credit Card,Personal Care Essentials
+TXN0539,2025-07-24,Expense,Shopping,4136.16,Credit Card,Credit Card,Backpack and Accessories
+TXN0540,2025-07-24,Expense,Transportation,122.04,Cash,Cash Wallet,City Bus Pass
+TXN0541,2025-07-25,Income,Freelancing,6835.66,Net Banking,Savings Account,Part-time Technical Writing Payment
+TXN0542,2025-07-25,Expense,Bills,1236.8,UPI,Savings Account,Cooking Gas Cylinder Refill
+TXN0543,2025-07-25,Expense,Shopping,2131.78,Credit Card,Credit Card,Backpack and Accessories
+TXN0544,2025-07-26,Expense,Bills,1202.71,UPI,Savings Account,Mobile Postpaid Recharge
+TXN0545,2025-07-26,Expense,Transportation,115.78,UPI,Savings Account,Cab Commute
+TXN0546,2025-07-27,Expense,Food,774.61,Cash,Cash Wallet,Coffee Shop Snack
+TXN0547,2025-07-28,Expense,Food,449.97,Debit Card,Savings Account,Fresh Vegetables and Fruits
+TXN0548,2025-07-28,Expense,Transportation,439.24,UPI,Savings Account,Two-Wheeler Fuel Refill
+TXN0549,2025-07-29,Expense,Healthcare,1477.28,UPI,Savings Account,General Physician Consultation
+TXN0550,2025-07-29,Expense,Other,702.55,UPI,Savings Account,Miscellaneous Personal Expense
+TXN0551,2025-07-30,Expense,Entertainment,523.66,Debit Card,Savings Account,Music App Subscription
+TXN0552,2025-07-30,Expense,Food,331.06,Cash,Cash Wallet,Campus Canteen Lunch
+TXN0553,2025-07-30,Expense,Food,1226.63,UPI,Savings Account,Fresh Vegetables and Fruits
+TXN0554,2025-07-31,Expense,Shopping,548.88,Cash,Cash Wallet,Seasonal Apparel Purchase
+TXN0555,2025-08-01,Expense,Food,759.84,UPI,Savings Account,Bakery and Dairy Items
+TXN0556,2025-08-01,Expense,Food,251.02,UPI,Savings Account,Online Food Order
+TXN0557,2025-08-01,Expense,Food,945.13,UPI,Savings Account,Grocery Store Purchase
+TXN0558,2025-08-01,Expense,Transportation,597.6,UPI,Savings Account,Two-Wheeler Fuel Refill
+TXN0559,2025-08-02,Expense,Food,443.82,Debit Card,Savings Account,Grocery Store Purchase
+TXN0560,2025-08-02,Expense,Transportation,539.12,Credit Card,Credit Card,City Bus Pass
+TXN0561,2025-08-03,Income,Salary,52262.82,Net Banking,Savings Account,Employer Payroll Deposit
+TXN0562,2025-08-03,Expense,Bills,2179.31,UPI,Savings Account,Electricity Bill Payment
+TXN0563,2025-08-03,Expense,Food,376.46,Debit Card,Savings Account,Restaurant Dinner
+TXN0564,2025-08-03,Expense,Transportation,528.7,UPI,Savings Account,Two-Wheeler Fuel Refill
+TXN0565,2025-08-04,Expense,Healthcare,1341.27,Cash,Cash Wallet,Diagnostic Lab Test
+TXN0566,2025-08-05,Expense,Bills,11500.0,Net Banking,Savings Account,Monthly House Rent
+TXN0567,2025-08-05,Expense,Transportation,432.15,UPI,Savings Account,Auto Rickshaw Ride
+TXN0568,2025-08-05,Expense,Transportation,423.02,Debit Card,Savings Account,Two-Wheeler Fuel Refill
+TXN0569,2025-08-06,Expense,Education,1408.09,UPI,Savings Account,Exam Registration Fee
+TXN0570,2025-08-06,Expense,Shopping,2610.43,Credit Card,Credit Card,Clothing and Footwear
+TXN0571,2025-08-07,Expense,Food,1013.77,Cash,Cash Wallet,Online Food Order
+TXN0572,2025-08-07,Expense,Other,1013.59,UPI,Savings Account,Charity Donation
+TXN0573,2025-08-08,Income,Freelancing,13437.15,Net Banking,Savings Account,Freelance Consulting Fee
+TXN0574,2025-08-08,Expense,Food,995.8,Cash,Cash Wallet,Restaurant Dinner
+TXN0575,2025-08-08,Expense,Food,227.45,Debit Card,Savings Account,Campus Canteen Lunch
+TXN0576,2025-08-08,Expense,Transportation,512.32,Cash,Cash Wallet,City Bus Pass
+TXN0577,2025-08-08,Expense,Transportation,45.87,UPI,Savings Account,Train Ticket Booking
+TXN0578,2025-08-09,Expense,Food,182.55,Cash,Cash Wallet,Campus Canteen Lunch
+TXN0579,2025-08-10,Expense,Healthcare,1007.46,UPI,Savings Account,Diagnostic Lab Test
+TXN0580,2025-08-10,Expense,Healthcare,790.9,UPI,Savings Account,Dental Checkup
+TXN0581,2025-08-11,Expense,Food,427.35,UPI,Savings Account,Online Food Order
+TXN0582,2025-08-11,Expense,Transportation,166.93,Cash,Cash Wallet,City Bus Pass
+TXN0583,2025-08-12,Income,Freelancing,6351.47,UPI,Savings Account,Freelance Consulting Fee
+TXN0584,2025-08-12,Expense,Food,570.36,UPI,Savings Account,Campus Canteen Lunch
+TXN0585,2025-08-12,Expense,Food,670.3,UPI,Savings Account,Fresh Vegetables and Fruits
+TXN0586,2025-08-12,Expense,Healthcare,762.8,UPI,Savings Account,First Aid and Vitamins
+TXN0587,2025-08-12,Expense,Transportation,325.98,UPI,Savings Account,City Bus Pass
+TXN0588,2025-08-14,Expense,Food,470.36,Credit Card,Credit Card,Grocery Store Purchase
+TXN0589,2025-08-14,Expense,Shopping,3052.71,UPI,Savings Account,Home Household Supplies
+TXN0590,2025-08-15,Expense,Bills,2249.4,UPI,Savings Account,Electricity Bill Payment
+TXN0591,2025-08-16,Expense,Other,1038.58,Net Banking,Savings Account,Courier and Postage Charge
+TXN0592,2025-08-17,Expense,Food,1247.17,Cash,Cash Wallet,Grocery Store Purchase
+TXN0593,2025-08-17,Expense,Food,989.51,Cash,Cash Wallet,Campus Canteen Lunch
+TXN0594,2025-08-17,Expense,Transportation,338.91,Cash,Cash Wallet,Train Ticket Booking
+TXN0595,2025-08-18,Expense,Transportation,639.73,Debit Card,Savings Account,Train Ticket Booking
+TXN0596,2025-08-19,Expense,Entertainment,921.17,Debit Card,Savings Account,Indoor Games and Bowling
+TXN0597,2025-08-19,Expense,Healthcare,766.81,Credit Card,Credit Card,Medical Pharmacy Medicines
+TXN0598,2025-08-19,Expense,Shopping,941.41,UPI,Savings Account,Seasonal Apparel Purchase
+TXN0599,2025-08-19,Expense,Shopping,3212.86,Credit Card,Credit Card,Online Electronics Accessory
+TXN0600,2025-08-19,Expense,Shopping,3974.92,Cash,Cash Wallet,Backpack and Accessories
+TXN0601,2025-08-20,Expense,Education,1349.47,UPI,Savings Account,Reference Textbook Purchase
+TXN0602,2025-08-20,Expense,Food,590.96,Cash,Cash Wallet,Restaurant Dinner
+TXN0603,2025-08-20,Expense,Food,114.91,Debit Card,Savings Account,Restaurant Dinner
+TXN0604,2025-08-20,Expense,Healthcare,2119.59,UPI,Savings Account,General Physician Consultation
+TXN0605,2025-08-20,Expense,Shopping,3643.64,UPI,Savings Account,Clothing and Footwear
+TXN0606,2025-08-21,Income,Freelancing,12696.59,Net Banking,Savings Account,Freelance Data Analytics Project
+TXN0607,2025-08-21,Expense,Bills,1078.64,UPI,Savings Account,Electricity Bill Payment
+TXN0608,2025-08-22,Expense,Bills,1208.07,Net Banking,Savings Account,Water and Maintenance Charge
+TXN0609,2025-08-22,Expense,Food,540.55,UPI,Savings Account,Online Food Order
+TXN0610,2025-08-22,Expense,Healthcare,1135.0,Cash,Cash Wallet,First Aid and Vitamins
+TXN0611,2025-08-22,Expense,Transportation,143.88,UPI,Savings Account,Auto Rickshaw Ride
+TXN0612,2025-08-23,Expense,Food,259.73,Cash,Cash Wallet,Bakery and Dairy Items
+TXN0613,2025-08-23,Expense,Food,1141.31,UPI,Savings Account,Coffee Shop Snack
+TXN0614,2025-08-23,Expense,Shopping,1761.44,Credit Card,Credit Card,Online Electronics Accessory
+TXN0615,2025-08-23,Expense,Shopping,1118.24,Debit Card,Savings Account,Clothing and Footwear
+TXN0616,2025-08-23,Expense,Transportation,597.65,Cash,Cash Wallet,Auto Rickshaw Ride
+TXN0617,2025-08-24,Expense,Entertainment,750.36,Credit Card,Credit Card,Music App Subscription
+TXN0618,2025-08-24,Expense,Entertainment,816.28,Debit Card,Savings Account,Music App Subscription
+TXN0619,2025-08-24,Expense,Food,788.93,UPI,Savings Account,Restaurant Dinner
+TXN0620,2025-08-25,Expense,Education,915.5,UPI,Savings Account,Exam Registration Fee
+TXN0621,2025-08-25,Expense,Education,371.18,UPI,Savings Account,Reference Textbook Purchase
+TXN0622,2025-08-25,Expense,Education,1198.52,Net Banking,Savings Account,Reference Textbook Purchase
+TXN0623,2025-08-25,Expense,Entertainment,700.22,Credit Card,Credit Card,Weekend Outing with Friends
+TXN0624,2025-08-25,Expense,Shopping,1489.73,Cash,Cash Wallet,Seasonal Apparel Purchase
+TXN0625,2025-08-26,Expense,Food,1015.12,Cash,Cash Wallet,Coffee Shop Snack
+TXN0626,2025-08-26,Expense,Food,245.67,UPI,Savings Account,Campus Canteen Lunch
+TXN0627,2025-08-26,Expense,Food,1147.72,UPI,Savings Account,Online Food Order
+TXN0628,2025-08-26,Expense,Healthcare,1628.31,UPI,Savings Account,Diagnostic Lab Test
+TXN0629,2025-08-26,Expense,Transportation,154.59,Debit Card,Savings Account,City Bus Pass
+TXN0630,2025-08-26,Expense,Transportation,272.36,UPI,Savings Account,City Bus Pass
+TXN0631,2025-08-27,Expense,Food,555.47,UPI,Savings Account,Bakery and Dairy Items
+TXN0632,2025-08-27,Expense,Food,1076.76,Cash,Cash Wallet,Restaurant Dinner
+TXN0633,2025-08-27,Expense,Food,1076.06,UPI,Savings Account,Bakery and Dairy Items
+TXN0634,2025-08-27,Expense,Shopping,2551.15,UPI,Savings Account,Home Household Supplies
+TXN0635,2025-08-27,Expense,Shopping,3653.78,Credit Card,Credit Card,Home Household Supplies
+TXN0636,2025-08-28,Expense,Food,501.97,Cash,Cash Wallet,Restaurant Dinner
+TXN0637,2025-08-28,Expense,Other,1346.79,Cash,Cash Wallet,ATM Convenience Fee
+TXN0638,2025-08-29,Expense,Food,995.67,UPI,Savings Account,Bakery and Dairy Items
+TXN0639,2025-08-29,Expense,Shopping,2644.76,UPI,Savings Account,Online Electronics Accessory
+TXN0640,2025-08-30,Expense,Entertainment,956.56,UPI,Savings Account,Streaming Subscription Renewal
+TXN0641,2025-08-30,Expense,Food,839.5,Cash,Cash Wallet,Online Food Order
+TXN0642,2025-08-30,Expense,Food,333.14,Cash,Cash Wallet,Campus Canteen Lunch
+TXN0643,2025-08-30,Expense,Transportation,60.24,UPI,Savings Account,Cab Commute
+TXN0644,2025-08-31,Expense,Healthcare,1357.71,UPI,Savings Account,General Physician Consultation
+TXN0645,2025-09-01,Expense,Bills,2104.03,Net Banking,Savings Account,Broadband Internet Bill
+TXN0646,2025-09-01,Expense,Food,972.16,Cash,Cash Wallet,Bakery and Dairy Items
+TXN0647,2025-09-02,Expense,Entertainment,983.54,UPI,Savings Account,Weekend Outing with Friends
+TXN0648,2025-09-02,Expense,Food,463.17,UPI,Savings Account,Coffee Shop Snack
+TXN0649,2025-09-02,Expense,Food,1117.27,Cash,Cash Wallet,Grocery Store Purchase
+TXN0650,2025-09-02,Expense,Healthcare,2431.53,Credit Card,Credit Card,Diagnostic Lab Test
+TXN0651,2025-09-03,Income,Salary,57805.06,Net Banking,Savings Account,Monthly Salary Credit
+TXN0652,2025-09-03,Expense,Food,464.18,UPI,Savings Account,Bakery and Dairy Items
+TXN0653,2025-09-03,Expense,Food,240.08,UPI,Savings Account,Bakery and Dairy Items
+TXN0654,2025-09-03,Expense,Healthcare,807.84,UPI,Savings Account,Dental Checkup
+TXN0655,2025-09-03,Expense,Shopping,356.39,Debit Card,Savings Account,Online Electronics Accessory
+TXN0656,2025-09-04,Expense,Bills,11500.0,Net Banking,Savings Account,Monthly House Rent
+TXN0657,2025-09-05,Expense,Bills,424.94,Net Banking,Savings Account,Cooking Gas Cylinder Refill
+TXN0658,2025-09-05,Expense,Bills,1838.63,Net Banking,Savings Account,Mobile Postpaid Recharge
+TXN0659,2025-09-05,Expense,Food,817.11,Cash,Cash Wallet,Fresh Vegetables and Fruits
+TXN0660,2025-09-05,Expense,Transportation,263.78,Cash,Cash Wallet,Two-Wheeler Fuel Refill
+TXN0661,2025-09-06,Expense,Education,2912.53,Debit Card,Savings Account,Technical Workshop Registration
+TXN0662,2025-09-06,Expense,Food,1102.45,Debit Card,Savings Account,Restaurant Dinner
+TXN0663,2025-09-06,Expense,Food,1157.18,UPI,Savings Account,Coffee Shop Snack
+TXN0664,2025-09-06,Expense,Healthcare,1949.35,UPI,Savings Account,Dental Checkup
+TXN0665,2025-09-06,Expense,Shopping,2930.28,UPI,Savings Account,Backpack and Accessories
+TXN0666,2025-09-07,Expense,Food,521.26,Cash,Cash Wallet,Campus Canteen Lunch
+TXN0667,2025-09-08,Expense,Bills,1311.55,UPI,Savings Account,Electricity Bill Payment
+TXN0668,2025-09-08,Expense,Bills,2150.01,UPI,Savings Account,Cooking Gas Cylinder Refill
+TXN0669,2025-09-08,Expense,Other,379.08,Debit Card,Savings Account,Miscellaneous Personal Expense
+TXN0670,2025-09-08,Expense,Transportation,122.99,Cash,Cash Wallet,City Bus Pass
+TXN0671,2025-09-08,Expense,Transportation,336.89,Cash,Cash Wallet,Auto Rickshaw Ride
+TXN0672,2025-09-10,Expense,Shopping,3717.06,Credit Card,Credit Card,Clothing and Footwear
+TXN0673,2025-09-11,Expense,Transportation,284.33,UPI,Savings Account,Two-Wheeler Fuel Refill
+TXN0674,2025-09-12,Expense,Food,794.86,Credit Card,Credit Card,Coffee Shop Snack
+TXN0675,2025-09-12,Expense,Healthcare,1297.74,Cash,Cash Wallet,Dental Checkup
+TXN0676,2025-09-12,Expense,Shopping,1041.04,Debit Card,Savings Account,Clothing and Footwear
+TXN0677,2025-09-13,Expense,Entertainment,1395.8,Credit Card,Credit Card,Weekend Outing with Friends
+TXN0678,2025-09-13,Expense,Food,432.77,Debit Card,Savings Account,Bakery and Dairy Items
+TXN0679,2025-09-13,Expense,Food,466.96,Debit Card,Savings Account,Campus Canteen Lunch
+TXN0680,2025-09-13,Expense,Other,1096.52,UPI,Savings Account,Miscellaneous Personal Expense
+TXN0681,2025-09-13,Expense,Transportation,706.17,Cash,Cash Wallet,Metro Card Recharge
+TXN0682,2025-09-14,Expense,Bills,1954.81,Credit Card,Credit Card,Broadband Internet Bill
+TXN0683,2025-09-14,Expense,Entertainment,861.24,UPI,Savings Account,Indoor Games and Bowling
+TXN0684,2025-09-14,Expense,Transportation,134.47,UPI,Savings Account,Auto Rickshaw Ride
+TXN0685,2025-09-15,Expense,Food,947.69,Debit Card,Savings Account,Bakery and Dairy Items
+TXN0686,2025-09-15,Expense,Other,1350.78,UPI,Savings Account,ATM Convenience Fee
+TXN0687,2025-09-15,Expense,Transportation,715.59,UPI,Savings Account,City Bus Pass
+TXN0688,2025-09-16,Expense,Bills,1507.08,Net Banking,Savings Account,Broadband Internet Bill
+TXN0689,2025-09-16,Expense,Entertainment,600.29,Credit Card,Credit Card,Music App Subscription
+TXN0690,2025-09-16,Expense,Food,936.92,Cash,Cash Wallet,Online Food Order
+TXN0691,2025-09-16,Expense,Food,561.54,UPI,Savings Account,Online Food Order
+TXN0692,2025-09-17,Income,Freelancing,8409.9,UPI,Savings Account,Dashboard Prototype Freelance Payout
+TXN0693,2025-09-17,Expense,Bills,1851.43,UPI,Savings Account,Broadband Internet Bill
+TXN0694,2025-09-18,Expense,Transportation,630.93,UPI,Savings Account,Two-Wheeler Fuel Refill
+TXN0695,2025-09-19,Expense,Transportation,209.01,Cash,Cash Wallet,Auto Rickshaw Ride
+TXN0696,2025-09-19,Expense,Transportation,632.59,Cash,Cash Wallet,Metro Card Recharge
+TXN0697,2025-09-20,Expense,Entertainment,942.98,UPI,Savings Account,Indoor Games and Bowling
+TXN0698,2025-09-20,Expense,Entertainment,1213.51,Credit Card,Credit Card,Indoor Games and Bowling
+TXN0699,2025-09-20,Expense,Food,158.59,Cash,Cash Wallet,Campus Canteen Lunch
+TXN0700,2025-09-20,Expense,Food,258.87,UPI,Savings Account,Fresh Vegetables and Fruits
+TXN0701,2025-09-20,Expense,Other,422.93,UPI,Savings Account,Charity Donation
+TXN0702,2025-09-21,Income,Freelancing,8945.52,Net Banking,Savings Account,Freelance Data Analytics Project
+TXN0703,2025-09-21,Expense,Entertainment,432.92,UPI,Savings Account,Streaming Subscription Renewal
+TXN0704,2025-09-21,Expense,Food,1237.29,UPI,Savings Account,Campus Canteen Lunch
+TXN0705,2025-09-22,Expense,Transportation,161.96,Cash,Cash Wallet,Auto Rickshaw Ride
+TXN0706,2025-09-23,Expense,Bills,2384.75,UPI,Savings Account,Broadband Internet Bill
+TXN0707,2025-09-23,Expense,Food,727.0,UPI,Savings Account,Campus Canteen Lunch
+TXN0708,2025-09-23,Expense,Food,114.64,UPI,Savings Account,Campus Canteen Lunch
+TXN0709,2025-09-23,Expense,Food,548.53,UPI,Savings Account,Online Food Order
+TXN0710,2025-09-23,Expense,Transportation,410.8,UPI,Savings Account,Two-Wheeler Fuel Refill
+TXN0711,2025-09-24,Expense,Bills,1792.64,UPI,Savings Account,Electricity Bill Payment
+TXN0712,2025-09-24,Expense,Entertainment,247.27,Credit Card,Credit Card,Weekend Outing with Friends
+TXN0713,2025-09-24,Expense,Healthcare,2518.28,Net Banking,Savings Account,General Physician Consultation
+TXN0714,2025-09-24,Expense,Other,125.76,UPI,Savings Account,Courier and Postage Charge
+TXN0715,2025-09-25,Expense,Transportation,630.0,Debit Card,Savings Account,Two-Wheeler Fuel Refill
+TXN0716,2025-09-25,Expense,Transportation,190.8,UPI,Savings Account,City Bus Pass
+TXN0717,2025-09-26,Income,Freelancing,10134.67,UPI,Savings Account,Part-time Technical Writing Payment
+TXN0718,2025-09-26,Expense,Food,1017.03,UPI,Savings Account,Bakery and Dairy Items
+TXN0719,2025-09-26,Expense,Transportation,165.27,UPI,Savings Account,Cab Commute
+TXN0720,2025-09-27,Expense,Food,699.8,UPI,Savings Account,Coffee Shop Snack
+TXN0721,2025-09-28,Expense,Food,917.03,Cash,Cash Wallet,Restaurant Dinner
+TXN0722,2025-09-28,Expense,Healthcare,897.2,UPI,Savings Account,General Physician Consultation
+TXN0723,2025-09-29,Expense,Bills,446.28,UPI,Savings Account,Water and Maintenance Charge
+TXN0724,2025-09-30,Expense,Transportation,349.15,UPI,Savings Account,Two-Wheeler Fuel Refill
+TXN0725,2025-10-01,Income,Salary,53136.83,Net Banking,Savings Account,Employer Payroll Deposit
+TXN0726,2025-10-01,Expense,Entertainment,1805.51,Debit Card,Savings Account,Weekend Outing with Friends
+TXN0727,2025-10-01,Expense,Food,1159.62,UPI,Savings Account,Restaurant Dinner
+TXN0728,2025-10-01,Expense,Other,1060.31,Credit Card,Credit Card,Courier and Postage Charge
+TXN0729,2025-10-02,Expense,Bills,11500.0,Net Banking,Savings Account,Monthly House Rent
+TXN0730,2025-10-02,Expense,Food,475.55,UPI,Savings Account,Grocery Store Purchase
+TXN0731,2025-10-02,Expense,Food,152.62,UPI,Savings Account,Bakery and Dairy Items
+TXN0732,2025-10-02,Expense,Transportation,214.88,UPI,Savings Account,Auto Rickshaw Ride
+TXN0733,2025-10-03,Expense,Entertainment,272.45,Credit Card,Credit Card,Music App Subscription
+TXN0734,2025-10-03,Expense,Food,1140.02,UPI,Savings Account,Fresh Vegetables and Fruits
+TXN0735,2025-10-03,Expense,Transportation,351.37,UPI,Savings Account,Two-Wheeler Fuel Refill
+TXN0736,2025-10-04,Expense,Food,1355.84,Debit Card,Savings Account,Fresh Vegetables and Fruits
+TXN0737,2025-10-04,Expense,Food,1079.53,Cash,Cash Wallet,Coffee Shop Snack
+TXN0738,2025-10-04,Expense,Food,835.2,UPI,Savings Account,Grocery Store Purchase
+TXN0739,2025-10-04,Expense,Healthcare,2305.65,UPI,Savings Account,First Aid and Vitamins
+TXN0740,2025-10-04,Expense,Transportation,374.69,UPI,Savings Account,Two-Wheeler Fuel Refill
+TXN0741,2025-10-05,Expense,Bills,1401.48,UPI,Savings Account,Water and Maintenance Charge
+TXN0742,2025-10-05,Expense,Bills,1681.78,Net Banking,Savings Account,Electricity Bill Payment
+TXN0743,2025-10-05,Expense,Food,86.44,UPI,Savings Account,Restaurant Dinner
+TXN0744,2025-10-06,Expense,Education,2417.93,UPI,Savings Account,Exam Registration Fee
+TXN0745,2025-10-06,Expense,Entertainment,1950.78,Credit Card,Credit Card,Indoor Games and Bowling
+TXN0746,2025-10-06,Expense,Food,865.4,Cash,Cash Wallet,Coffee Shop Snack
+TXN0747,2025-10-07,Expense,Food,1213.55,Cash,Cash Wallet,Campus Canteen Lunch
+TXN0748,2025-10-07,Expense,Food,1277.89,UPI,Savings Account,Restaurant Dinner
+TXN0749,2025-10-07,Expense,Food,1086.32,UPI,Savings Account,Restaurant Dinner
+TXN0750,2025-10-08,Expense,Food,847.59,Cash,Cash Wallet,Online Food Order
+TXN0751,2025-10-08,Expense,Shopping,4539.98,Debit Card,Savings Account,Online Electronics Accessory
+TXN0752,2025-10-08,Expense,Transportation,718.52,UPI,Savings Account,Train Ticket Booking
+TXN0753,2025-10-09,Expense,Bills,2194.07,Net Banking,Savings Account,Cooking Gas Cylinder Refill
+TXN0754,2025-10-10,Income,Freelancing,6059.06,Net Banking,Savings Account,Part-time Technical Writing Payment
+TXN0755,2025-10-10,Expense,Food,515.24,Cash,Cash Wallet,Bakery and Dairy Items
+TXN0756,2025-10-10,Expense,Shopping,5194.6,Credit Card,Credit Card,Seasonal Apparel Purchase
+TXN0757,2025-10-11,Expense,Bills,435.67,Net Banking,Savings Account,Electricity Bill Payment
+TXN0758,2025-10-11,Expense,Transportation,128.19,Credit Card,Credit Card,Metro Card Recharge
+TXN0759,2025-10-11,Expense,Transportation,209.16,Cash,Cash Wallet,Cab Commute
+TXN0760,2025-10-12,Expense,Food,1125.08,UPI,Savings Account,Restaurant Dinner
+TXN0761,2025-10-12,Expense,Transportation,233.22,Cash,Cash Wallet,Metro Card Recharge
+TXN0762,2025-10-12,Expense,Transportation,568.33,Cash,Cash Wallet,Auto Rickshaw Ride
+TXN0763,2025-10-13,Expense,Transportation,137.93,UPI,Savings Account,City Bus Pass
+TXN0764,2025-10-14,Expense,Education,394.44,UPI,Savings Account,Technical Workshop Registration
+TXN0765,2025-10-14,Expense,Entertainment,396.06,Debit Card,Savings Account,Indoor Games and Bowling
+TXN0766,2025-10-14,Expense,Food,718.08,UPI,Savings Account,Online Food Order
+TXN0767,2025-10-14,Expense,Shopping,1921.31,UPI,Savings Account,Backpack and Accessories
+TXN0768,2025-10-15,Expense,Food,1315.57,UPI,Savings Account,Bakery and Dairy Items
+TXN0769,2025-10-15,Expense,Healthcare,1651.67,Credit Card,Credit Card,Medical Pharmacy Medicines
+TXN0770,2025-10-15,Expense,Shopping,3721.66,Cash,Cash Wallet,Clothing and Footwear
+TXN0771,2025-10-16,Expense,Food,318.62,UPI,Savings Account,Bakery and Dairy Items
+TXN0772,2025-10-16,Expense,Shopping,2657.7,UPI,Savings Account,Clothing and Footwear
+TXN0773,2025-10-16,Expense,Shopping,1829.08,UPI,Savings Account,Clothing and Footwear
+TXN0774,2025-10-17,Expense,Food,1334.33,Credit Card,Credit Card,Bakery and Dairy Items
+TXN0775,2025-10-17,Expense,Food,1654.1,UPI,Savings Account,Grocery Store Purchase
+TXN0776,2025-10-17,Expense,Transportation,592.62,Cash,Cash Wallet,Two-Wheeler Fuel Refill
+TXN0777,2025-10-17,Expense,Transportation,385.21,UPI,Savings Account,Cab Commute
+TXN0778,2025-10-18,Expense,Food,904.23,UPI,Savings Account,Campus Canteen Lunch
+TXN0779,2025-10-18,Expense,Healthcare,1636.29,UPI,Savings Account,General Physician Consultation
+TXN0780,2025-10-19,Expense,Entertainment,1828.41,Credit Card,Credit Card,Indoor Games and Bowling
+TXN0781,2025-10-19,Expense,Food,881.85,Debit Card,Savings Account,Fresh Vegetables and Fruits
+TXN0782,2025-10-19,Expense,Healthcare,1967.36,Debit Card,Savings Account,Medical Pharmacy Medicines
+TXN0783,2025-10-20,Expense,Food,249.23,Debit Card,Savings Account,Fresh Vegetables and Fruits
+TXN0784,2025-10-20,Expense,Shopping,3090.1,Credit Card,Credit Card,Seasonal Apparel Purchase
+TXN0785,2025-10-20,Expense,Shopping,1150.42,UPI,Savings Account,Personal Care Essentials
+TXN0786,2025-10-20,Expense,Transportation,594.53,Cash,Cash Wallet,Auto Rickshaw Ride
+TXN0787,2025-10-20,Expense,Transportation,470.41,UPI,Savings Account,City Bus Pass
+TXN0788,2025-10-21,Income,Freelancing,10208.46,UPI,Savings Account,Freelance Data Analytics Project
+TXN0789,2025-10-21,Expense,Food,1458.55,Credit Card,Credit Card,Online Food Order
+TXN0790,2025-10-21,Expense,Food,829.07,Cash,Cash Wallet,Bakery and Dairy Items
+TXN0791,2025-10-21,Expense,Healthcare,2555.97,UPI,Savings Account,Medical Pharmacy Medicines
+TXN0792,2025-10-21,Expense,Transportation,739.18,UPI,Savings Account,Cab Commute
+TXN0793,2025-10-23,Expense,Entertainment,1891.35,Credit Card,Credit Card,Weekend Outing with Friends
+TXN0794,2025-10-23,Expense,Food,1000.15,Debit Card,Savings Account,Campus Canteen Lunch
+TXN0795,2025-10-23,Expense,Food,1424.36,UPI,Savings Account,Coffee Shop Snack
+TXN0796,2025-10-23,Expense,Transportation,648.91,UPI,Savings Account,City Bus Pass
+TXN0797,2025-10-23,Expense,Transportation,243.27,Cash,Cash Wallet,Cab Commute
+TXN0798,2025-10-24,Expense,Entertainment,190.02,Credit Card,Credit Card,Music App Subscription
+TXN0799,2025-10-25,Income,Freelancing,7222.91,Net Banking,Savings Account,Freelance Consulting Fee
+TXN0800,2025-10-25,Expense,Food,1566.68,UPI,Savings Account,Grocery Store Purchase
+TXN0801,2025-10-26,Expense,Bills,1929.61,Net Banking,Savings Account,Broadband Internet Bill
+TXN0802,2025-10-26,Expense,Food,1174.25,UPI,Savings Account,Restaurant Dinner
+TXN0803,2025-10-26,Expense,Food,358.3,Cash,Cash Wallet,Fresh Vegetables and Fruits
+TXN0804,2025-10-26,Expense,Shopping,1953.14,UPI,Savings Account,Personal Care Essentials
+TXN0805,2025-10-27,Expense,Entertainment,438.93,UPI,Savings Account,Streaming Subscription Renewal
+TXN0806,2025-10-27,Expense,Shopping,3457.4,Debit Card,Savings Account,Seasonal Apparel Purchase
+TXN0807,2025-10-27,Expense,Shopping,424.14,Cash,Cash Wallet,Online Electronics Accessory
+TXN0808,2025-10-27,Expense,Shopping,4168.48,UPI,Savings Account,Home Household Supplies
+TXN0809,2025-10-28,Income,Other,2007.55,Net Banking,Savings Account,Unused Item Resale
+TXN0810,2025-10-28,Expense,Education,1789.94,Cash,Cash Wallet,Online Certification Course
+TXN0811,2025-10-28,Expense,Food,301.5,Cash,Cash Wallet,Restaurant Dinner
+TXN0812,2025-10-29,Expense,Food,1446.82,Cash,Cash Wallet,Coffee Shop Snack
+TXN0813,2025-10-30,Expense,Food,1345.8,UPI,Savings Account,Coffee Shop Snack
+TXN0814,2025-10-30,Expense,Transportation,85.35,Cash,Cash Wallet,Train Ticket Booking
+TXN0815,2025-10-31,Expense,Bills,592.78,UPI,Savings Account,Electricity Bill Payment
+TXN0816,2025-10-31,Expense,Transportation,130.06,UPI,Savings Account,Cab Commute
+TXN0817,2025-11-01,Expense,Food,636.99,Debit Card,Savings Account,Coffee Shop Snack
+TXN0818,2025-11-01,Expense,Transportation,252.82,UPI,Savings Account,City Bus Pass
+TXN0819,2025-11-02,Expense,Bills,639.47,UPI,Savings Account,Electricity Bill Payment
+TXN0820,2025-11-02,Expense,Food,719.11,UPI,Savings Account,Campus Canteen Lunch
+TXN0821,2025-11-02,Expense,Other,458.61,UPI,Savings Account,Charity Donation
+TXN0822,2025-11-02,Expense,Shopping,1047.23,UPI,Savings Account,Backpack and Accessories
+TXN0823,2025-11-02,Expense,Shopping,1600.72,Credit Card,Credit Card,Backpack and Accessories
+TXN0824,2025-11-03,Income,Salary,54622.91,Net Banking,Savings Account,Employer Payroll Deposit
+TXN0825,2025-11-03,Expense,Bills,11500.0,Net Banking,Savings Account,Monthly House Rent
+TXN0826,2025-11-03,Expense,Bills,1425.46,Net Banking,Savings Account,Mobile Postpaid Recharge
+TXN0827,2025-11-03,Expense,Food,1511.95,Cash,Cash Wallet,Restaurant Dinner
+TXN0828,2025-11-03,Expense,Food,667.35,Cash,Cash Wallet,Bakery and Dairy Items
+TXN0829,2025-11-03,Expense,Healthcare,2526.95,Debit Card,Savings Account,Diagnostic Lab Test
+TXN0830,2025-11-03,Expense,Shopping,2892.31,Cash,Cash Wallet,Clothing and Footwear
+TXN0831,2025-11-05,Income,Freelancing,14492.14,Net Banking,Savings Account,Part-time Technical Writing Payment
+TXN0832,2025-11-05,Expense,Food,1035.55,Cash,Cash Wallet,Fresh Vegetables and Fruits
+TXN0833,2025-11-05,Expense,Food,110.6,UPI,Savings Account,Coffee Shop Snack
+TXN0834,2025-11-05,Expense,Food,479.31,UPI,Savings Account,Fresh Vegetables and Fruits
+TXN0835,2025-11-05,Expense,Other,1120.97,Net Banking,Savings Account,ATM Convenience Fee
+TXN0836,2025-11-06,Expense,Healthcare,1934.94,Debit Card,Savings Account,General Physician Consultation
+TXN0837,2025-11-07,Expense,Transportation,651.81,Debit Card,Savings Account,Cab Commute
+TXN0838,2025-11-08,Expense,Healthcare,267.26,UPI,Savings Account,General Physician Consultation
+TXN0839,2025-11-09,Expense,Food,1334.78,Cash,Cash Wallet,Bakery and Dairy Items
+TXN0840,2025-11-09,Expense,Healthcare,764.77,Net Banking,Savings Account,Diagnostic Lab Test
+TXN0841,2025-11-09,Expense,Healthcare,2583.26,Debit Card,Savings Account,First Aid and Vitamins
+TXN0842,2025-11-09,Expense,Shopping,4853.27,Credit Card,Credit Card,Online Electronics Accessory
+TXN0843,2025-11-09,Expense,Transportation,526.7,UPI,Savings Account,Two-Wheeler Fuel Refill
+TXN0844,2025-11-10,Expense,Entertainment,1458.76,Credit Card,Credit Card,Music App Subscription
+TXN0845,2025-11-10,Expense,Food,547.65,UPI,Savings Account,Restaurant Dinner
+TXN0846,2025-11-10,Expense,Food,145.82,Debit Card,Savings Account,Campus Canteen Lunch
+TXN0847,2025-11-11,Expense,Education,2648.82,UPI,Savings Account,Technical Workshop Registration
+TXN0848,2025-11-11,Expense,Food,1553.03,Cash,Cash Wallet,Campus Canteen Lunch
+TXN0849,2025-11-11,Expense,Food,710.73,UPI,Savings Account,Grocery Store Purchase
+TXN0850,2025-11-11,Expense,Shopping,1864.71,UPI,Savings Account,Home Household Supplies
+TXN0851,2025-11-11,Expense,Transportation,641.29,UPI,Savings Account,Train Ticket Booking
+TXN0852,2025-11-12,Income,Freelancing,8248.4,UPI,Savings Account,Freelance Data Analytics Project
+TXN0853,2025-11-12,Expense,Bills,1591.43,UPI,Savings Account,Electricity Bill Payment
+TXN0854,2025-11-12,Expense,Transportation,374.5,Debit Card,Savings Account,City Bus Pass
+TXN0855,2025-11-13,Expense,Education,1394.13,Debit Card,Savings Account,Stationery and Notebooks
+TXN0856,2025-11-13,Expense,Entertainment,1091.41,Credit Card,Credit Card,Movie Ticket Booking
+TXN0857,2025-11-13,Expense,Transportation,168.12,UPI,Savings Account,Cab Commute
+TXN0858,2025-11-13,Expense,Transportation,245.6,UPI,Savings Account,Cab Commute
+TXN0859,2025-11-14,Expense,Food,1682.73,Debit Card,Savings Account,Fresh Vegetables and Fruits
+TXN0860,2025-11-14,Expense,Food,1150.09,UPI,Savings Account,Campus Canteen Lunch
+TXN0861,2025-11-14,Expense,Other,1224.34,Net Banking,Savings Account,Miscellaneous Personal Expense
+TXN0862,2025-11-14,Expense,Transportation,84.05,UPI,Savings Account,Auto Rickshaw Ride
+TXN0863,2025-11-15,Expense,Bills,1903.93,UPI,Savings Account,Mobile Postpaid Recharge
+TXN0864,2025-11-15,Expense,Entertainment,609.09,Credit Card,Credit Card,Streaming Subscription Renewal
+TXN0865,2025-11-15,Expense,Food,1501.26,Cash,Cash Wallet,Campus Canteen Lunch
+TXN0866,2025-11-15,Expense,Transportation,206.91,UPI,Savings Account,Two-Wheeler Fuel Refill
+TXN0867,2025-11-16,Expense,Food,543.33,Cash,Cash Wallet,Campus Canteen Lunch
+TXN0868,2025-11-17,Expense,Bills,676.41,UPI,Savings Account,Cooking Gas Cylinder Refill
+TXN0869,2025-11-17,Expense,Transportation,340.59,Cash,Cash Wallet,Metro Card Recharge
+TXN0870,2025-11-18,Expense,Bills,2131.15,Net Banking,Savings Account,Cooking Gas Cylinder Refill
+TXN0871,2025-11-18,Expense,Food,116.51,UPI,Savings Account,Restaurant Dinner
+TXN0872,2025-11-18,Expense,Transportation,360.99,UPI,Savings Account,Train Ticket Booking
+TXN0873,2025-11-19,Income,Other,2397.42,UPI,Savings Account,Unused Item Resale
+TXN0874,2025-11-19,Expense,Food,1408.26,Debit Card,Savings Account,Bakery and Dairy Items
+TXN0875,2025-11-19,Expense,Food,680.65,Cash,Cash Wallet,Coffee Shop Snack
+TXN0876,2025-11-19,Expense,Food,810.32,Debit Card,Savings Account,Grocery Store Purchase
+TXN0877,2025-11-19,Expense,Shopping,3870.04,UPI,Savings Account,Backpack and Accessories
+TXN0878,2025-11-19,Expense,Transportation,735.6,UPI,Savings Account,Train Ticket Booking
+TXN0879,2025-11-20,Expense,Bills,1346.98,Debit Card,Savings Account,Cooking Gas Cylinder Refill
+TXN0880,2025-11-20,Expense,Food,942.53,Cash,Cash Wallet,Restaurant Dinner
+TXN0881,2025-11-20,Expense,Shopping,4163.86,Credit Card,Credit Card,Clothing and Footwear
+TXN0882,2025-11-21,Expense,Education,3197.36,UPI,Savings Account,Reference Textbook Purchase
+TXN0883,2025-11-21,Expense,Food,764.61,UPI,Savings Account,Coffee Shop Snack
+TXN0884,2025-11-21,Expense,Food,1108.1,UPI,Savings Account,Coffee Shop Snack
+TXN0885,2025-11-21,Expense,Food,1028.74,UPI,Savings Account,Online Food Order
+TXN0886,2025-11-21,Expense,Food,1424.26,Credit Card,Credit Card,Campus Canteen Lunch
+TXN0887,2025-11-21,Expense,Other,351.59,UPI,Savings Account,Charity Donation
+TXN0888,2025-11-21,Expense,Shopping,672.01,UPI,Savings Account,Clothing and Footwear
+TXN0889,2025-11-22,Expense,Entertainment,269.85,UPI,Savings Account,Music App Subscription
+TXN0890,2025-11-22,Expense,Food,820.69,Debit Card,Savings Account,Fresh Vegetables and Fruits
+TXN0891,2025-11-22,Expense,Shopping,1873.89,UPI,Savings Account,Home Household Supplies
+TXN0892,2025-11-22,Expense,Transportation,448.58,UPI,Savings Account,Auto Rickshaw Ride
+TXN0893,2025-11-23,Expense,Bills,2234.68,Credit Card,Credit Card,Cooking Gas Cylinder Refill
+TXN0894,2025-11-23,Expense,Education,3011.61,Net Banking,Savings Account,Online Certification Course
+TXN0895,2025-11-23,Expense,Entertainment,380.32,Credit Card,Credit Card,Music App Subscription
+TXN0896,2025-11-24,Expense,Shopping,1207.87,UPI,Savings Account,Clothing and Footwear
+TXN0897,2025-11-25,Expense,Bills,486.95,Net Banking,Savings Account,Cooking Gas Cylinder Refill
+TXN0898,2025-11-25,Expense,Bills,649.85,UPI,Savings Account,Mobile Postpaid Recharge
+TXN0899,2025-11-25,Expense,Bills,1587.66,UPI,Savings Account,Electricity Bill Payment
+TXN0900,2025-11-25,Expense,Food,1285.6,UPI,Savings Account,Bakery and Dairy Items
+TXN0901,2025-11-25,Expense,Healthcare,436.27,UPI,Savings Account,First Aid and Vitamins
+TXN0902,2025-11-25,Expense,Shopping,2104.86,Credit Card,Credit Card,Home Household Supplies
+TXN0903,2025-11-25,Expense,Shopping,980.31,Credit Card,Credit Card,Personal Care Essentials
+TXN0904,2025-11-26,Expense,Transportation,739.13,UPI,Savings Account,Cab Commute
+TXN0905,2025-11-28,Expense,Bills,1562.23,UPI,Savings Account,Water and Maintenance Charge
+TXN0906,2025-11-28,Expense,Entertainment,934.86,Debit Card,Savings Account,Weekend Outing with Friends
+TXN0907,2025-11-28,Expense,Food,916.27,Cash,Cash Wallet,Campus Canteen Lunch
+TXN0908,2025-11-28,Expense,Transportation,746.26,UPI,Savings Account,Train Ticket Booking
+TXN0909,2025-11-28,Expense,Transportation,170.8,Cash,Cash Wallet,Two-Wheeler Fuel Refill
+TXN0910,2025-11-28,Expense,Transportation,563.27,UPI,Savings Account,Two-Wheeler Fuel Refill
+TXN0911,2025-11-29,Expense,Food,364.16,UPI,Savings Account,Fresh Vegetables and Fruits
+TXN0912,2025-11-29,Expense,Food,1685.48,UPI,Savings Account,Bakery and Dairy Items
+TXN0913,2025-11-29,Expense,Transportation,502.71,Cash,Cash Wallet,City Bus Pass
+TXN0914,2025-11-30,Income,Freelancing,12903.18,Net Banking,Savings Account,Freelance Data Analytics Project
+TXN0915,2025-11-30,Expense,Healthcare,960.43,Net Banking,Savings Account,General Physician Consultation
+TXN0916,2025-11-30,Expense,Shopping,5027.34,UPI,Savings Account,Personal Care Essentials
+TXN0917,2025-12-01,Income,Salary,56828.59,Net Banking,Savings Account,Employer Payroll Deposit
+TXN0918,2025-12-01,Expense,Education,1085.58,UPI,Savings Account,Technical Workshop Registration
+TXN0919,2025-12-01,Expense,Healthcare,537.64,Debit Card,Savings Account,Dental Checkup
+TXN0920,2025-12-01,Expense,Shopping,3821.32,Credit Card,Credit Card,Clothing and Footwear
+TXN0921,2025-12-02,Expense,Entertainment,1133.51,UPI,Savings Account,Streaming Subscription Renewal
+TXN0922,2025-12-02,Expense,Food,759.76,UPI,Savings Account,Restaurant Dinner
+TXN0923,2025-12-02,Expense,Other,902.78,UPI,Savings Account,Miscellaneous Personal Expense
+TXN0924,2025-12-03,Expense,Entertainment,427.62,Debit Card,Savings Account,Weekend Outing with Friends
+TXN0925,2025-12-03,Expense,Food,866.52,UPI,Savings Account,Restaurant Dinner
+TXN0926,2025-12-03,Expense,Transportation,400.69,UPI,Savings Account,Auto Rickshaw Ride
+TXN0927,2025-12-04,Expense,Food,353.71,UPI,Savings Account,Campus Canteen Lunch
+TXN0928,2025-12-04,Expense,Food,1175.27,UPI,Savings Account,Coffee Shop Snack
+TXN0929,2025-12-04,Expense,Food,362.41,UPI,Savings Account,Restaurant Dinner
+TXN0930,2025-12-04,Expense,Shopping,2239.22,Cash,Cash Wallet,Seasonal Apparel Purchase
+TXN0931,2025-12-04,Expense,Transportation,579.76,Cash,Cash Wallet,Train Ticket Booking
+TXN0932,2025-12-05,Expense,Bills,11500.0,Net Banking,Savings Account,Monthly House Rent
+TXN0933,2025-12-05,Expense,Healthcare,2395.02,Debit Card,Savings Account,General Physician Consultation
+TXN0934,2025-12-06,Expense,Shopping,1961.64,UPI,Savings Account,Clothing and Footwear
+TXN0935,2025-12-07,Expense,Shopping,983.74,UPI,Savings Account,Clothing and Footwear
+TXN0936,2025-12-07,Expense,Transportation,458.44,UPI,Savings Account,Train Ticket Booking
+TXN0937,2025-12-08,Expense,Bills,2271.88,Debit Card,Savings Account,Electricity Bill Payment
+TXN0938,2025-12-08,Expense,Bills,1348.27,Net Banking,Savings Account,Mobile Postpaid Recharge
+TXN0939,2025-12-08,Expense,Healthcare,479.48,UPI,Savings Account,Medical Pharmacy Medicines
+TXN0940,2025-12-08,Expense,Other,246.62,Net Banking,Savings Account,Charity Donation
+TXN0941,2025-12-08,Expense,Shopping,2958.99,UPI,Savings Account,Online Electronics Accessory
+TXN0942,2025-12-09,Expense,Entertainment,926.11,Debit Card,Savings Account,Weekend Outing with Friends
+TXN0943,2025-12-09,Expense,Entertainment,1362.93,UPI,Savings Account,Indoor Games and Bowling
+TXN0944,2025-12-09,Expense,Food,842.76,UPI,Savings Account,Coffee Shop Snack
+TXN0945,2025-12-10,Expense,Healthcare,288.05,Debit Card,Savings Account,First Aid and Vitamins
+TXN0946,2025-12-10,Expense,Shopping,3910.51,Credit Card,Credit Card,Home Household Supplies
+TXN0947,2025-12-11,Income,Freelancing,7959.94,UPI,Savings Account,Freelance Consulting Fee
+TXN0948,2025-12-11,Expense,Food,694.35,UPI,Savings Account,Coffee Shop Snack
+TXN0949,2025-12-12,Expense,Food,1201.51,UPI,Savings Account,Online Food Order
+TXN0950,2025-12-13,Income,Freelancing,9149.74,Net Banking,Savings Account,Dashboard Prototype Freelance Payout
+TXN0951,2025-12-13,Expense,Food,938.19,Cash,Cash Wallet,Fresh Vegetables and Fruits
+TXN0952,2025-12-13,Expense,Healthcare,467.87,UPI,Savings Account,First Aid and Vitamins
+TXN0953,2025-12-13,Expense,Shopping,2947.2,UPI,Savings Account,Home Household Supplies
+TXN0954,2025-12-13,Expense,Transportation,609.61,Cash,Cash Wallet,Two-Wheeler Fuel Refill
+TXN0955,2025-12-14,Expense,Bills,1035.98,Net Banking,Savings Account,Mobile Postpaid Recharge
+TXN0956,2025-12-14,Expense,Food,584.65,Cash,Cash Wallet,Fresh Vegetables and Fruits
+TXN0957,2025-12-14,Expense,Healthcare,294.65,Net Banking,Savings Account,Diagnostic Lab Test
+TXN0958,2025-12-15,Expense,Education,494.05,Net Banking,Savings Account,Online Certification Course
+TXN0959,2025-12-15,Expense,Education,1464.84,Debit Card,Savings Account,Technical Workshop Registration
+TXN0960,2025-12-16,Expense,Food,236.89,UPI,Savings Account,Bakery and Dairy Items
+TXN0961,2025-12-16,Expense,Food,475.99,UPI,Savings Account,Grocery Store Purchase
+TXN0962,2025-12-16,Expense,Shopping,2737.57,UPI,Savings Account,Personal Care Essentials
+TXN0963,2025-12-17,Expense,Food,771.17,UPI,Savings Account,Grocery Store Purchase
+TXN0964,2025-12-18,Expense,Food,157.87,UPI,Savings Account,Online Food Order
+TXN0965,2025-12-18,Expense,Transportation,165.76,Credit Card,Credit Card,Two-Wheeler Fuel Refill
+TXN0966,2025-12-19,Expense,Food,884.57,Cash,Cash Wallet,Bakery and Dairy Items
+TXN0967,2025-12-19,Expense,Food,211.12,UPI,Savings Account,Coffee Shop Snack
+TXN0968,2025-12-19,Expense,Shopping,2909.68,UPI,Savings Account,Online Electronics Accessory
+TXN0969,2025-12-19,Expense,Shopping,1832.59,Cash,Cash Wallet,Home Household Supplies
+TXN0970,2025-12-20,Expense,Shopping,2343.0,UPI,Savings Account,Online Electronics Accessory
+TXN0971,2025-12-20,Expense,Transportation,697.21,Debit Card,Savings Account,Two-Wheeler Fuel Refill
+TXN0972,2025-12-21,Expense,Food,254.77,UPI,Savings Account,Fresh Vegetables and Fruits
+TXN0973,2025-12-21,Expense,Healthcare,354.38,Debit Card,Savings Account,Diagnostic Lab Test
+TXN0974,2025-12-21,Expense,Transportation,526.16,Debit Card,Savings Account,Cab Commute
+TXN0975,2025-12-22,Expense,Food,764.03,Cash,Cash Wallet,Grocery Store Purchase
+TXN0976,2025-12-22,Expense,Transportation,501.8,UPI,Savings Account,Train Ticket Booking
+TXN0977,2025-12-23,Expense,Entertainment,673.92,Credit Card,Credit Card,Streaming Subscription Renewal
+TXN0978,2025-12-23,Expense,Entertainment,964.83,UPI,Savings Account,Movie Ticket Booking
+TXN0979,2025-12-24,Expense,Food,268.69,Debit Card,Savings Account,Bakery and Dairy Items
+TXN0980,2025-12-24,Expense,Food,670.61,UPI,Savings Account,Fresh Vegetables and Fruits
+TXN0981,2025-12-24,Expense,Shopping,1870.78,UPI,Savings Account,Online Electronics Accessory
+TXN0982,2025-12-26,Expense,Bills,2183.35,Net Banking,Savings Account,Broadband Internet Bill
+TXN0983,2025-12-26,Expense,Education,2402.57,Cash,Cash Wallet,Exam Registration Fee
+TXN0984,2025-12-26,Expense,Food,807.62,UPI,Savings Account,Restaurant Dinner
+TXN0985,2025-12-26,Expense,Food,469.72,UPI,Savings Account,Grocery Store Purchase
+TXN0986,2025-12-26,Expense,Shopping,1480.34,UPI,Savings Account,Seasonal Apparel Purchase
+TXN0987,2025-12-26,Expense,Shopping,3543.3,UPI,Savings Account,Online Electronics Accessory
+TXN0988,2025-12-27,Expense,Food,798.82,Cash,Cash Wallet,Bakery and Dairy Items
+TXN0989,2025-12-27,Expense,Shopping,3205.61,Cash,Cash Wallet,Personal Care Essentials
+TXN0990,2025-12-28,Expense,Food,862.03,UPI,Savings Account,Coffee Shop Snack
+TXN0991,2025-12-28,Expense,Food,770.67,Cash,Cash Wallet,Online Food Order
+TXN0992,2025-12-28,Expense,Shopping,3687.19,Debit Card,Savings Account,Personal Care Essentials
+TXN0993,2025-12-28,Expense,Transportation,364.56,Cash,Cash Wallet,City Bus Pass
+TXN0994,2025-12-29,Expense,Entertainment,398.44,Credit Card,Credit Card,Weekend Outing with Friends
+TXN0995,2025-12-30,Expense,Bills,2383.55,UPI,Savings Account,Broadband Internet Bill
+TXN0996,2025-12-30,Expense,Entertainment,1473.87,Credit Card,Credit Card,Streaming Subscription Renewal
+TXN0997,2025-12-30,Expense,Transportation,266.29,UPI,Savings Account,Metro Card Recharge
+TXN0998,2025-12-31,Expense,Bills,895.68,Net Banking,Savings Account,Broadband Internet Bill
+TXN0999,2025-12-31,Expense,Food,145.01,UPI,Savings Account,Bakery and Dairy Items
+TXN1000,2025-12-31,Expense,Shopping,2514.36,Debit Card,Savings Account,Seasonal Apparel Purchase

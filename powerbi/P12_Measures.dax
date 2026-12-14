@@ -1,0 +1,97 @@
+// P12 DAX measures for the P12 star-schema model.
+// Create each measure in Power BI Desktop, preferably in a dedicated Measures table.
+
+Total Income (INR) =
+CALCULATE(
+    SUM(FactTransactions[Amount]),
+    KEEPFILTERS(DimTransactionType[Transaction_Type] = "Income")
+)
+
+Total Expenses (INR) =
+CALCULATE(
+    SUM(FactTransactions[Amount]),
+    KEEPFILTERS(DimTransactionType[Transaction_Type] = "Expense")
+)
+
+Total Savings (INR) =
+[Total Income (INR)] - [Total Expenses (INR)]
+
+Savings Rate (%) =
+DIVIDE([Total Savings (INR)], [Total Income (INR)], 0)
+
+Transaction Count =
+COUNTROWS(FactTransactions)
+
+Average Monthly Expenses (INR) =
+AVERAGEX(
+    FILTER(
+        VALUES(DimMonth[MonthStart]),
+        CALCULATE([Total Expenses (INR)]) > 0
+    ),
+    CALCULATE([Total Expenses (INR)])
+)
+
+Budget Amount (INR) =
+SUM(FactBudgets[Budget_Amount])
+
+Actual Spending (INR) =
+[Total Expenses (INR)]
+
+Budget Remaining (INR) =
+[Budget Amount (INR)] - [Actual Spending (INR)]
+
+Budget Utilization (%) =
+DIVIDE(
+    [Actual Spending (INR)],
+    [Budget Amount (INR)],
+    0
+)
+
+// Use in visuals at Month and Category grain. The total budget comparison
+// is calculated separately below so grand totals sum monthly/category overruns.
+Overspending Amount (INR) =
+MAX(
+    0,
+    [Actual Spending (INR)] - [Budget Amount (INR)]
+)
+
+Total Monthly Overspending (INR) =
+SUMX(
+    FactBudgets,
+    VAR BudgetMonth = FactBudgets[MonthStart]
+    VAR BudgetCategory = FactBudgets[Category]
+    VAR BudgetValue = FactBudgets[Budget_Amount]
+    VAR ActualValue =
+        CALCULATE(
+            [Actual Spending (INR)],
+            REMOVEFILTERS(DimMonth),
+            TREATAS({BudgetMonth}, DimMonth[MonthStart]),
+            REMOVEFILTERS(DimCategory),
+            TREATAS({BudgetCategory}, DimCategory[Category])
+        )
+    RETURN
+        MAX(0, ActualValue - BudgetValue)
+)
+
+Overspent Budget Rows =
+SUMX(
+    FactBudgets,
+    VAR BudgetMonth = FactBudgets[MonthStart]
+    VAR BudgetCategory = FactBudgets[Category]
+    VAR BudgetValue = FactBudgets[Budget_Amount]
+    VAR ActualValue =
+        CALCULATE(
+            [Actual Spending (INR)],
+            REMOVEFILTERS(DimMonth),
+            TREATAS({BudgetMonth}, DimMonth[MonthStart]),
+            REMOVEFILTERS(DimCategory),
+            TREATAS({BudgetCategory}, DimCategory[Category])
+        )
+    RETURN
+        IF(ActualValue > BudgetValue, 1, 0)
+)
+
+// Suggested Power BI format strings:
+// INR measures: ₹#,##0.00;[Red]-₹#,##0.00;₹0.00
+// Percentage measures (Savings Rate (%) and Budget Utilization (%)): 0.00%
+//   (Formatted directly as decimals in [0, 1] / negative ratios so Power BI displays -10.68% and 195.26%.)
