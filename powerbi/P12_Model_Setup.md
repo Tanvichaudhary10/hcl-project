@@ -47,17 +47,17 @@ workspace. Complete the following steps there:
 8. Create the measures in `P12_Measures.dax` one at a time (Power BI Desktop
    does not import a plain `.dax` file as a measure package). Set their
    formatting as described in the DAX file.
-9. Build the dashboard visuals on **Page 1** (and optionally a **Budget & Overspending** page):
-   - **KPI Cards:** `Total Income (INR)`, `Total Expenses (INR)`, `Total Savings (INR)`, `Savings Rate (%)`, `Budget Remaining (INR)`
-   - **Slicers:** `DimMonth[MonthLabel]`, `DimCategory[Category]`, `DimTransactionType[Transaction_Type]`, `DimPaymentMethod[Payment_Method]`, `DimAccount[Account_Type]`
-   - **Visuals:**
-     - Clustered Column Chart: `DimMonth[MonthLabel]` vs. `[Total Income (INR)]` & `[Total Expenses (INR)]`
-     - Horizontal Bar Chart: `DimCategory[Category]` vs. `[Total Expenses (INR)]`
-     - Line/Column Chart: `DimMonth[MonthLabel]` vs. `[Total Savings (INR)]`
-     - Clustered Column Chart: `DimCategory[Category]` vs. `[Budget Amount (INR)]` & `[Actual Spending (INR)]`
-     - Donut Chart: `DimPaymentMethod[Payment_Method]` vs. `[Transaction Count]`
-     - Column Chart: `DimAccount[Account_Type]` vs. `[Total Expenses (INR)]`
-     - Table (Overspending Detection): `DimMonth[MonthLabel]`, `DimCategory[Category]`, `[Budget Amount (INR)]`, `[Actual Spending (INR)]`, `[Overspending Amount (INR)]` (filter `[Overspending Amount (INR)] > 0`)
+9. Build the three dashboard pages in Power BI Desktop:
+   - **Page 1 — Executive Overview:**
+     - KPI Cards: `Total Income (INR)`, `Total Expenses (INR)`, `Total Savings (INR)`, `Savings Rate (%)`
+     - Visuals: Monthly Income vs. Expenses line/column chart (`DimMonth[MonthLabel]`), Category-wise Expenses bar chart (`DimCategory[Category]`), Monthly Savings column/line chart (`DimMonth[MonthLabel]`), Transaction Type distribution (`DimTransactionType[Transaction_Type]`)
+   - **Page 2 — Budget Analysis:**
+     - KPI Cards: `Budget Amount (INR)`, `Actual Spending (INR)`, `Budget Remaining (INR)`, `Budget Utilization (%)`
+     - Visuals: Budget vs. Actual comparison chart (`DimCategory[Category]`), Category-wise Overspending bar chart (`[Overspending Amount (INR)]`), Monthly Budget Trend (`DimMonth[MonthLabel]`), Overspending Category Table (`DimMonth[MonthLabel]`, `DimCategory[Category]`, `[Budget Amount (INR)]`, `[Actual Spending (INR)]`, `[Overspending Amount (INR)]`, filtered or conditionally formatted for over-budget vs. within-budget rows)
+   - **Page 3 — Transaction Analysis:**
+     - KPI Cards: `Transaction Count`, Average Transaction Value (`AVERAGEX(FactTransactions, FactTransactions[Amount])` or `DIVIDE([Total Income (INR)] + [Total Expenses (INR)], [Transaction Count])`)
+     - Visuals: Payment Method distribution (`DimPaymentMethod[Payment_Method]`), Account-wise spending (`DimAccount[Account_Type]`), Category-wise spending (`DimCategory[Category]`), Transaction History table (`Transaction_ID`, `Date`, `Description`, `Category`, `Transaction_Type`, `Account_Type`, `Payment_Method`, `Amount`)
+   - **Interactivity across all pages:** Add slicers for Month (`DimMonth[MonthLabel]`), Category (`DimCategory[Category]`), Account (`DimAccount[Account_Type]`), Transaction Type (`DimTransactionType[Transaction_Type]`), and Payment Method (`DimPaymentMethod[Payment_Method]`), and verify cross-filtering and tooltips.
 10. Save the PBIX (`powerbi/Personal_Expense_Tracker_P12.pbix`). If an older stub query (`QueryFactTransactions_Generated`) exists in Power Query Editor, delete it so only the single `FactTransactions` query remains.
 
 ## Expected Unfiltered Benchmark Values (Verified Against P8 SQL & P9 Python)
